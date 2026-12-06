@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-05T15:14:22.385Z",
+  "updatedAt": "2026-12-06T15:16:30.337Z",
   "totals": {
-    "views": 6614520,
-    "likes": 124276,
-    "posts": 44146,
-    "users": 6924
+    "views": 6624430,
+    "likes": 124526,
+    "posts": 44211,
+    "users": 6935
   },
   "users": [
     {
       "id": "83237760",
       "name": "dTfN",
       "handle": "deTEfabulaNar_",
-      "followers": 14762,
+      "followers": 14763,
       "avatar": "https://pbs.twimg.com/profile_images/1986431891147243520/9EwlD0PU_normal.jpg",
-      "views": 507077,
-      "likes": 7742,
-      "posts": 1104,
-      "mentions": 1104,
+      "views": 507121,
+      "likes": 7743,
+      "posts": 1105,
+      "mentions": 1105,
       "keyword": 75,
       "firstPost": "Wed Jun 03 13:43:07 +0000 2026",
-      "lastPost": "Fri Dec 04 13:56:46 +0000 2026",
+      "lastPost": "Sat Dec 05 18:08:09 +0000 2026",
       "topPosts": [
         {
           "text": "1 point 👀\n\n@variational_io 43-64$\n@Lighter_xyz $20$\n@arcus_xyz +10$\n@risextrade +10$\n@TxFlow_L1 1-3$\n@pacifica_fi +0.1$\n@OndoPerps 0.2$-0.75$\n@reya_xyz +1$ (S1) -3$ (S2)\n@hibachi_xyz  0.1$\n@QFEX ?\n@entropyIO ?\n@popdex_ ?\n@Ostium ?\n@DecibelTrade ? https://t.co/DlWFxmph3q",
@@ -1666,15 +1666,15 @@
       "id": "1318213059412975616",
       "name": "capy",
       "handle": "capy_onchain",
-      "followers": 2142,
+      "followers": 2161,
       "avatar": "https://pbs.twimg.com/profile_images/2105006166359085056/29e3XF6j_normal.jpg",
-      "views": 39676,
+      "views": 39705,
       "likes": 906,
-      "posts": 221,
-      "mentions": 221,
+      "posts": 222,
+      "mentions": 222,
       "keyword": 36,
       "firstPost": "Wed Jun 03 14:19:55 +0000 2026",
-      "lastPost": "Fri Dec 04 21:45:14 +0000 2026",
+      "lastPost": "Sat Dec 05 17:51:58 +0000 2026",
       "topPosts": [
         {
           "text": "What are perp points worth right now?\n\nHere’s my current price snapshot, in USD per point:\n\n@variational_io : $35–45\n@Lighter_xyz RH: $10–15\n@risextrade : $5–7\n@extendedapp : $0.80–1.20\n@nadoHQ : $0.40–0.50\n@hibachi_xyz : $0.25–0.30\n@bulktrade : $0.20–0.30\n@pacifica_fi : $0.10–0.20\n@QFEX : ?\n@entropyIO : ?\n@arcus_xyz : ?\n@TxFlow_L1 : ?\n\nMost of these ranges look fairly priced to me given current market conditions. For some perp DEXs, we’re still waiting to see how their points will be valued.\n\nBut the price of a point is only half the equation. What you actually spend to farm it matters just as much.\n\nWhich perp on this list looks most underpriced or overpriced to you, and why?",
@@ -1812,6 +1812,57 @@
           "url": "https://x.com/infinitybanyan/status/2072385590402613303",
           "views": 2596,
           "likes": 42
+        }
+      ]
+    },
+    {
+      "id": "1975640567632830465",
+      "name": "HyprEarn",
+      "handle": "HyprEarn",
+      "followers": 3472,
+      "avatar": "https://pbs.twimg.com/profile_images/1976157277473390592/qmd4yyIe_normal.jpg",
+      "views": 37960,
+      "likes": 880,
+      "posts": 59,
+      "mentions": 59,
+      "keyword": 21,
+      "firstPost": "Thu Oct 08 11:45:13 +0000 2026",
+      "lastPost": "Sat Dec 05 15:30:07 +0000 2026",
+      "topPosts": [
+        {
+          "text": "$70K in rewards. 3 trading competitions. One trading desk.\n\nThe breakdown:\n• @risextrade: $50K\n• @ArcusIndia : $10K\n• @HyprEarn: upto $10K\n\nWhy limit yourself to one leaderboard when your trading strategies can work across all three?\n\nHere's how you can put HyprEarn to work:\n\n1. Delta Neutral Agents\n\nCapture funding rates and spreads on selected tokens while keeping directional exposure neutral. Potential APY can reach up to 60%.\n\n2. Market Making Agent\n\nDeploy maker strategies to generate trading volume while keeping costs low.\n\nYour trading activity can contribute towards multiple competition leaderboards, subject to each competition's eligibility rules.\n\nMake every trade count!",
+          "id": "2121241983427760550",
+          "url": "https://x.com/HyprEarn/status/2121241983427760550",
+          "views": 4081,
+          "likes": 73
+        },
+        {
+          "text": "RiseX is now live on HyprEarn.\n\nYou can trade @risextrade perps with the full HyprEarn stack:\n- AI Copilot for one-click trade suggestions\n- Alpha Agents and Delta Neutral Agents to run strategies\n- Market Making for low CPM\n\nOne desk. Every edge, live. https://t.co/iVPUrcw5Vb",
+          "id": "2120158301614899405",
+          "url": "https://x.com/HyprEarn/status/2120158301614899405",
+          "views": 3891,
+          "likes": 79
+        },
+        {
+          "text": "Time to rise!\n\nThe HyprEarn x @risextrade Trading Competition is LIVE.\n\n- Up to $10,000 USDC on the line\n- Top traders win USDC and 500+ RISEx points\n- Runs 11th Nov to 25th Nov\n\nEvery trade grows the prize pool. Let the climb begin! https://t.co/X2WquWy5iD",
+          "id": "2120578283456880832",
+          "url": "https://x.com/HyprEarn/status/2120578283456880832",
+          "views": 3777,
+          "likes": 82
+        },
+        {
+          "text": "GTA 6 is finally here. You have a city to explore, not charts to stare at.\n\nWhile you're away, let HyprEarn keep your trading strategies running.\n\nAutomate your trading with:\n→ Alpha Agents\n→ Delta Neutral\n→ Market Making\n\nP.S. HyprEarn x @risextrade competition is LIVE! https://t.co/rlcsS266JC",
+          "id": "2123432472960802987",
+          "url": "https://x.com/HyprEarn/status/2123432472960802987",
+          "views": 3707,
+          "likes": 53
+        },
+        {
+          "text": "Still chasing the top of the Perpkin Spice leaderboard?\n\nHyprEarn is now at a flat 1 bps across every feature on @risextrade.\n\nLive until Dec 8! https://t.co/vKVIZFDIof",
+          "id": "2127760748940321266",
+          "url": "https://x.com/HyprEarn/status/2127760748940321266",
+          "views": 3654,
+          "likes": 49
         }
       ]
     },
@@ -2020,53 +2071,53 @@
       ]
     },
     {
-      "id": "1975640567632830465",
-      "name": "HyprEarn",
-      "handle": "HyprEarn",
-      "followers": 3472,
-      "avatar": "https://pbs.twimg.com/profile_images/1976157277473390592/qmd4yyIe_normal.jpg",
-      "views": 34327,
-      "likes": 816,
-      "posts": 58,
-      "mentions": 58,
-      "keyword": 20,
-      "firstPost": "Thu Oct 08 11:45:13 +0000 2026",
-      "lastPost": "Fri Dec 04 13:20:41 +0000 2026",
+      "id": "90900732",
+      "name": "0xfarmed",
+      "handle": "0xfarmed",
+      "followers": 2043,
+      "avatar": "https://pbs.twimg.com/profile_images/1928094506273931264/OrMtSXW4_normal.jpg",
+      "views": 34044,
+      "likes": 540,
+      "posts": 303,
+      "mentions": 303,
+      "keyword": 274,
+      "firstPost": "Wed Jun 03 14:01:16 +0000 2026",
+      "lastPost": "Sat Dec 05 22:52:00 +0000 2026",
       "topPosts": [
         {
-          "text": "$70K in rewards. 3 trading competitions. One trading desk.\n\nThe breakdown:\n• @risextrade: $50K\n• @ArcusIndia : $10K\n• @HyprEarn: upto $10K\n\nWhy limit yourself to one leaderboard when your trading strategies can work across all three?\n\nHere's how you can put HyprEarn to work:\n\n1. Delta Neutral Agents\n\nCapture funding rates and spreads on selected tokens while keeping directional exposure neutral. Potential APY can reach up to 60%.\n\n2. Market Making Agent\n\nDeploy maker strategies to generate trading volume while keeping costs low.\n\nYour trading activity can contribute towards multiple competition leaderboards, subject to each competition's eligibility rules.\n\nMake every trade count!",
-          "id": "2121241983427760550",
-          "url": "https://x.com/HyprEarn/status/2121241983427760550",
-          "views": 4081,
-          "likes": 73
+          "text": "Day 256 of what the fish i am doing on-chain.      \n\n1. @risextrade\n\nTop play for the next 9 months, lock in now. Points starting soon.   \n\nGet in there and make some trades, this is the easiest its going to be if you want to rake in some cheap points.  \n\nCODES : IG5LD06Q,OX2HQ2P4  \n\n2. On @RobinhoodCrypto playing around with @S_L_V_R_FUN \n\nSimilar dynamics as @ORE , i made back my investment in couple of days. So riding this to infinity\n\nRight now the jackpot is at 100 $ETH , the odds of this hitting are wild right now.\n\n3. Go Spain !",
+          "id": "2078909559826182246",
+          "url": "https://x.com/0xfarmed/status/2078909559826182246",
+          "views": 1440,
+          "likes": 20
         },
         {
-          "text": "RiseX is now live on HyprEarn.\n\nYou can trade @risextrade perps with the full HyprEarn stack:\n- AI Copilot for one-click trade suggestions\n- Alpha Agents and Delta Neutral Agents to run strategies\n- Market Making for low CPM\n\nOne desk. Every edge, live. https://t.co/iVPUrcw5Vb",
-          "id": "2120158301614899405",
-          "url": "https://x.com/HyprEarn/status/2120158301614899405",
-          "views": 3891,
-          "likes": 79
+          "text": "Found a 42% APY funding imbalance on HYPE\n\nLong on @risextrade, short on @tradehotstuff to capture it\n\nFarm points + create volume while staying market neutral. Timing is critical\n\n1. HYPE: 42% APY\n Long RiseX, Short HotStuff\n\n2. ZEC: 12% APY\n Long HotStuff, Short RiseX\n\nVolume = points = rewards. What's your play?\n\nTrade on HotStuff with my ref: https://t.co/RRzzlgtP73",
+          "id": "2067330942285513019",
+          "url": "https://x.com/0xfarmed/status/2067330942285513019",
+          "views": 1188,
+          "likes": 13
         },
         {
-          "text": "Time to rise!\n\nThe HyprEarn x @risextrade Trading Competition is LIVE.\n\n- Up to $10,000 USDC on the line\n- Top traders win USDC and 500+ RISEx points\n- Runs 11th Nov to 25th Nov\n\nEvery trade grows the prize pool. Let the climb begin! https://t.co/X2WquWy5iD",
-          "id": "2120578283456880832",
-          "url": "https://x.com/HyprEarn/status/2120578283456880832",
-          "views": 3777,
-          "likes": 82
+          "text": "Day 258 of what the fish i am doing on-chain.       \n\n 1. @risextrade\n\ncreate volume, use @tread_fi or delta neutral trades - Do anything.\n\nNext 4-6 weeks are going to be the easiest ever to get  points.\n\nhttps://t.co/v8onI3oJ44 \n\n2. @ryskfinance , if you are getting started in options this a great platform to explore and understand how basics work.\n\nYou are selling volatility and crypto has tons of it.\n\nhttps://t.co/Izb7RR8Cs0\n\nCovered calls = Get paid to agree to sell higher price\nCash-secured puts =  Get paid to agree to buy lower",
+          "id": "2079737889089548773",
+          "url": "https://x.com/0xfarmed/status/2079737889089548773",
+          "views": 1095,
+          "likes": 20
         },
         {
-          "text": "GTA 6 is finally here. You have a city to explore, not charts to stare at.\n\nWhile you're away, let HyprEarn keep your trading strategies running.\n\nAutomate your trading with:\n→ Alpha Agents\n→ Delta Neutral\n→ Market Making\n\nP.S. HyprEarn x @risextrade competition is LIVE! https://t.co/rlcsS266JC",
-          "id": "2123432472960802987",
-          "url": "https://x.com/HyprEarn/status/2123432472960802987",
-          "views": 3707,
-          "likes": 53
+          "text": "Day 233 of what the fish i am doing on-chain.\n\n1. DN trading on @risextrade and @tradehotstuff\n\nYou can vibe code a bot to take DN trades for you. Set limit orders on one and market on the other. Limit orders are incentivized as its bring liquidity and tighter spreads.\n\nThere are always decent ARB's on these exchanges. Starting early is the only edge\n\nCode for risex - T3H6LJ9C  https://t.co/RRzzlgtP73          \n\n2.  Vault's on perp DEX's are under-rated.\n\n@Lighter_xyz  @variational_io vaults were around 100-150% APY consistently, these are Yield printers and i think that's the reason why they never opened the Vault to regular users. Teams got to eat !\n\nSome Vaults you can deposit stable and earn decent yields+points\n@extendedapp \nhttps://t.co/rbyczWtso2\n@tradehotstuff https://t.co/RRzzlgtP73\n@risextrade - coming soon\n\nRLP has been doing well. Public access coming soon, so sign up and be ready. Assuming there would be caps to begin with, so be early.",
+          "id": "2069526220002443570",
+          "url": "https://x.com/0xfarmed/status/2069526220002443570",
+          "views": 572,
+          "likes": 13
         },
         {
-          "text": "Still chasing the top of the Perpkin Spice leaderboard?\n\nHyprEarn is now at a flat 1 bps across every feature on @risextrade.\n\nLive until Dec 8! https://t.co/vKVIZFDIof",
-          "id": "2127760748940321266",
-          "url": "https://x.com/HyprEarn/status/2127760748940321266",
-          "views": 3654,
-          "likes": 49
+          "text": "Day 226 of what the fish i am doing on-chain.                      \n\n1. Active DN trading on @risextrade and @tradehotstuff\n\nFunding ARB's are good on these exchanges.If you think, these exchanges are building some thing cool and unique, get started now. Starting early is the only edge \n\nCode for risex - T3H6LJ9C \nhttps://t.co/RRzzlgtP73       \n\n 2.  Soccer bets on @Polymarket , volume with minimal losses.\n\n3. Wild strength in $HYPE , high recommend not to leverage trade, spot and chill. This thing is going to hit 100 in no time.",
+          "id": "2066891301304639995",
+          "url": "https://x.com/0xfarmed/status/2066891301304639995",
+          "views": 499,
+          "likes": 6
         }
       ]
     },
@@ -2118,57 +2169,6 @@
           "url": "https://x.com/Lady_Farming/status/2102426448237580532",
           "views": 999,
           "likes": 30
-        }
-      ]
-    },
-    {
-      "id": "90900732",
-      "name": "0xfarmed",
-      "handle": "0xfarmed",
-      "followers": 2043,
-      "avatar": "https://pbs.twimg.com/profile_images/1928094506273931264/OrMtSXW4_normal.jpg",
-      "views": 33464,
-      "likes": 532,
-      "posts": 298,
-      "mentions": 298,
-      "keyword": 269,
-      "firstPost": "Wed Jun 03 14:01:16 +0000 2026",
-      "lastPost": "Fri Dec 04 22:46:00 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Day 256 of what the fish i am doing on-chain.      \n\n1. @risextrade\n\nTop play for the next 9 months, lock in now. Points starting soon.   \n\nGet in there and make some trades, this is the easiest its going to be if you want to rake in some cheap points.  \n\nCODES : IG5LD06Q,OX2HQ2P4  \n\n2. On @RobinhoodCrypto playing around with @S_L_V_R_FUN \n\nSimilar dynamics as @ORE , i made back my investment in couple of days. So riding this to infinity\n\nRight now the jackpot is at 100 $ETH , the odds of this hitting are wild right now.\n\n3. Go Spain !",
-          "id": "2078909559826182246",
-          "url": "https://x.com/0xfarmed/status/2078909559826182246",
-          "views": 1440,
-          "likes": 20
-        },
-        {
-          "text": "Found a 42% APY funding imbalance on HYPE\n\nLong on @risextrade, short on @tradehotstuff to capture it\n\nFarm points + create volume while staying market neutral. Timing is critical\n\n1. HYPE: 42% APY\n Long RiseX, Short HotStuff\n\n2. ZEC: 12% APY\n Long HotStuff, Short RiseX\n\nVolume = points = rewards. What's your play?\n\nTrade on HotStuff with my ref: https://t.co/RRzzlgtP73",
-          "id": "2067330942285513019",
-          "url": "https://x.com/0xfarmed/status/2067330942285513019",
-          "views": 1188,
-          "likes": 13
-        },
-        {
-          "text": "Day 258 of what the fish i am doing on-chain.       \n\n 1. @risextrade\n\ncreate volume, use @tread_fi or delta neutral trades - Do anything.\n\nNext 4-6 weeks are going to be the easiest ever to get  points.\n\nhttps://t.co/v8onI3oJ44 \n\n2. @ryskfinance , if you are getting started in options this a great platform to explore and understand how basics work.\n\nYou are selling volatility and crypto has tons of it.\n\nhttps://t.co/Izb7RR8Cs0\n\nCovered calls = Get paid to agree to sell higher price\nCash-secured puts =  Get paid to agree to buy lower",
-          "id": "2079737889089548773",
-          "url": "https://x.com/0xfarmed/status/2079737889089548773",
-          "views": 1095,
-          "likes": 20
-        },
-        {
-          "text": "Day 233 of what the fish i am doing on-chain.\n\n1. DN trading on @risextrade and @tradehotstuff\n\nYou can vibe code a bot to take DN trades for you. Set limit orders on one and market on the other. Limit orders are incentivized as its bring liquidity and tighter spreads.\n\nThere are always decent ARB's on these exchanges. Starting early is the only edge\n\nCode for risex - T3H6LJ9C  https://t.co/RRzzlgtP73          \n\n2.  Vault's on perp DEX's are under-rated.\n\n@Lighter_xyz  @variational_io vaults were around 100-150% APY consistently, these are Yield printers and i think that's the reason why they never opened the Vault to regular users. Teams got to eat !\n\nSome Vaults you can deposit stable and earn decent yields+points\n@extendedapp \nhttps://t.co/rbyczWtso2\n@tradehotstuff https://t.co/RRzzlgtP73\n@risextrade - coming soon\n\nRLP has been doing well. Public access coming soon, so sign up and be ready. Assuming there would be caps to begin with, so be early.",
-          "id": "2069526220002443570",
-          "url": "https://x.com/0xfarmed/status/2069526220002443570",
-          "views": 572,
-          "likes": 13
-        },
-        {
-          "text": "Day 226 of what the fish i am doing on-chain.                      \n\n1. Active DN trading on @risextrade and @tradehotstuff\n\nFunding ARB's are good on these exchanges.If you think, these exchanges are building some thing cool and unique, get started now. Starting early is the only edge \n\nCode for risex - T3H6LJ9C \nhttps://t.co/RRzzlgtP73       \n\n 2.  Soccer bets on @Polymarket , volume with minimal losses.\n\n3. Wild strength in $HYPE , high recommend not to leverage trade, spot and chill. This thing is going to hit 100 in no time.",
-          "id": "2066891301304639995",
-          "url": "https://x.com/0xfarmed/status/2066891301304639995",
-          "views": 499,
-          "likes": 6
         }
       ]
     },
@@ -2737,15 +2737,15 @@
       "id": "964088126648938496",
       "name": "Rakesh100.rise",
       "handle": "Rakeshshawaskme",
-      "followers": 1795,
+      "followers": 1796,
       "avatar": "https://pbs.twimg.com/profile_images/2127260263045017600/s85pA_CS_normal.jpg",
-      "views": 21469,
-      "likes": 811,
-      "posts": 412,
-      "mentions": 412,
-      "keyword": 157,
+      "views": 21573,
+      "likes": 814,
+      "posts": 416,
+      "mentions": 416,
+      "keyword": 159,
       "firstPost": "Sun Aug 30 13:16:21 +0000 2026",
-      "lastPost": "Fri Dec 04 18:59:36 +0000 2026",
+      "lastPost": "Sat Dec 05 11:59:04 +0000 2026",
       "topPosts": [
         {
           "text": "When I discovered @risechain in December 2024 and heard they were building world's fastest blockchains, I was immediately excited.\n\nBut my conviction grew even stronger when I learned they were building @risextrade, a decentralized exchange that genuinely feels like a centralized exchange in terms of orderbook updates, execution speed, and market depth.\n\nThat's when I realized the bigger picture. They're building one of the fastest blockchains to power one of the fastest decentralized exchanges, with the ambition to compete with CEXs while keeping everything onchain.\n\nSince then, I've been following RISE and RISEx closely. I consider myself one of the early believers in this ecosystem. It's been 2 years since i am with them.\n\nI wanted to dig deeper and understand who was actually building this.\n\nI started researching the founders, their backgrounds, their investors, and the vision behind the project.\n\nThe more I looked, the more interesting it became.\n\nRISE has a team with serious technical ambitions. Co-founder and CEO @sam_battenally has experience building DeFi products, CTO @hai_rise brings strong engineering and protocol-building expertise, and @sashaaa contributes experience in growth and ecosystem development.\n\nThis doesn't feel like another team launching a perp DEX just to capitalize on the current narrative. They're here to genuinely trying to push DeFi next level 🎚️.\n\nThen I looked at the backers.\n\nFinality Capital Partners led their $3.2M seed round, with participation from Orange DAO, DACM, Ether fi Ventures, P2 Ventures, MH Ventures, Public Works, and notable angels investors including Vitalik Buterin, Stani Kulechov, Sandeep Nailwal, and Anthony Sassano.\n\nGalaxy Ventures later invested another $4M, adding even more institutional conviction to the project.\n\nBut what really caught my attention was the technology.\n\nThey're building a high-performance Ethereum Layer 2 designed for ultra-low latency and massive throughput, with RISEx built on top of that infrastructure.\n\nAn onchain orderbook, CEX-like trading experience, self-custody, and an ecosystem where orderbook markets can eventually become composable with DeFi.\n\nAnd just a few days ago, Sam Battenally introduced Fuse, a new liquidity model combining RFQ + CLOB. 👀\n\nTheir short-term goal is to list 1,000 markets in 2027, with a long-term ambition of expanding to 10,000+ markets.\n\nTraditional RFQ models have their limitations: less price competition, limited transparency, reliance on liquidity providers, and no organically developing public orderbook depth.\n\nCLOBs have their own challenges, especially when launching new markets without sufficient liquidity.\n\nBoth models have their strengths, but both have limitations.\n\nThat's exactly where Fuse comes in.\n\nFuse combines a broker model with a traditional orderbook. New markets can launch with a broker providing liquidity from day one, even when the orderbook is initially empty.\n\nUsers can start trading immediately instead of waiting for market makers to build liquidity from scratch.\n\nHonestly, I'm paying serious attention to RISEx.\n\nFor me, points are just an incentive. The real thesis is the team, the technology, the backing, and what they're trying to build over the long term.\n\nI don't want to chase projects after everyone starts talking about them. I'd rather do my research early, take calculated risks, and position myself before the crowd arrives.\n\nRISEx is one of the projects I'm willing to bet on right now.\n\nDo your own research. Never blindly follow anyone. Dig into the team, technology, and backers before making your own decisions.\n\nIf you want to explore RISEx:\n\n🔗 https://t.co/DAuuV6Scfe",
@@ -4718,6 +4718,57 @@
       ]
     },
     {
+      "id": "1359985369165488132",
+      "name": "Ralph.goose",
+      "handle": "Ralph2sol",
+      "followers": 1296,
+      "avatar": "https://pbs.twimg.com/profile_images/2099431519915823113/KG2pUgeE_normal.jpg",
+      "views": 12008,
+      "likes": 666,
+      "posts": 131,
+      "mentions": 131,
+      "keyword": 4,
+      "firstPost": "Thu Jun 04 05:09:37 +0000 2026",
+      "lastPost": "Sat Dec 05 15:55:50 +0000 2026",
+      "topPosts": [
+        {
+          "text": "When you can finally post on X what you actually do in real life... 🤡\n\nI must admit, quite a nice option\n\nWen badge @variational_io and @risextrade ? 😅 https://t.co/iHoy0SdIHY",
+          "id": "2125230436494213414",
+          "url": "https://x.com/Ralph2sol/status/2125230436494213414",
+          "views": 915,
+          "likes": 47
+        },
+        {
+          "text": "The Ralph Goose Company Trading Competition is live on @risextrade 🫡\n\nTrade for your share of $2,000+ in cash prizes and loads of points\n\nHit $100K in trading volume to land a spot on the leaderboard\n\nCheck the leaderboard in the \"Competition\" tab, just select Ralph Goose Company competition\n\nNot on board yet? Join through my link now! 👀\nhttps://t.co/cPNtl4wgIp",
+          "id": "2128553798243151968",
+          "url": "https://x.com/Ralph2sol/status/2128553798243151968",
+          "views": 870,
+          "likes": 29
+        },
+        {
+          "text": "Retro points for the first weeks of activity on @risextrade  just dropped 🫡\n\n1204 points - rank 173\n\nGot there thanks to the early @tread_fi  integration\n\nRan a few mm bots early\n\njust that 👀 https://t.co/59KAa7x61p",
+          "id": "2080365584831696968",
+          "url": "https://x.com/Ralph2sol/status/2080365584831696968",
+          "views": 604,
+          "likes": 41
+        },
+        {
+          "text": "gRisex! 🫡\n\nThis week gave me a record in @risextrade  points distribution\n\nI stacked a full 50 points onto my bankroll\n\nDon't forget the 12.5% boost from Ralph Goose Company 👀\n\nhttps://t.co/pOU10x0Ihr https://t.co/Eqzi72S20T",
+          "id": "2124585935119560966",
+          "url": "https://x.com/Ralph2sol/status/2124585935119560966",
+          "views": 554,
+          "likes": 42
+        },
+        {
+          "text": "gRisex! 🫡\n\nYesterday's points distribution on @risextrade just dropped\n\nGot 46 points, now sitting at 1,785 total\n\nSomehow you're still not here?\n\nRalph Goose Company is waiting for you with a boost  👀\n\nhttps://t.co/pOU10x1g6Z https://t.co/8FTfEVxzML",
+          "id": "2125466604905578973",
+          "url": "https://x.com/Ralph2sol/status/2125466604905578973",
+          "views": 538,
+          "likes": 41
+        }
+      ]
+    },
+    {
       "id": "334241684",
       "name": "Serenova",
       "handle": "Serenovapee",
@@ -4964,57 +5015,6 @@
           "url": "https://x.com/MassonTrichrom/status/2081834381685981392",
           "views": 861,
           "likes": 27
-        }
-      ]
-    },
-    {
-      "id": "1359985369165488132",
-      "name": "Ralph.goose",
-      "handle": "Ralph2sol",
-      "followers": 1298,
-      "avatar": "https://pbs.twimg.com/profile_images/2099431519915823113/KG2pUgeE_normal.jpg",
-      "views": 11771,
-      "likes": 652,
-      "posts": 129,
-      "mentions": 129,
-      "keyword": 4,
-      "firstPost": "Thu Jun 04 05:09:37 +0000 2026",
-      "lastPost": "Fri Dec 04 20:05:23 +0000 2026",
-      "topPosts": [
-        {
-          "text": "When you can finally post on X what you actually do in real life... 🤡\n\nI must admit, quite a nice option\n\nWen badge @variational_io and @risextrade ? 😅 https://t.co/iHoy0SdIHY",
-          "id": "2125230436494213414",
-          "url": "https://x.com/Ralph2sol/status/2125230436494213414",
-          "views": 915,
-          "likes": 47
-        },
-        {
-          "text": "The Ralph Goose Company Trading Competition is live on @risextrade 🫡\n\nTrade for your share of $2,000+ in cash prizes and loads of points\n\nHit $100K in trading volume to land a spot on the leaderboard\n\nCheck the leaderboard in the \"Competition\" tab, just select Ralph Goose Company competition\n\nNot on board yet? Join through my link now! 👀\nhttps://t.co/cPNtl4wgIp",
-          "id": "2128553798243151968",
-          "url": "https://x.com/Ralph2sol/status/2128553798243151968",
-          "views": 870,
-          "likes": 29
-        },
-        {
-          "text": "Retro points for the first weeks of activity on @risextrade  just dropped 🫡\n\n1204 points - rank 173\n\nGot there thanks to the early @tread_fi  integration\n\nRan a few mm bots early\n\njust that 👀 https://t.co/59KAa7x61p",
-          "id": "2080365584831696968",
-          "url": "https://x.com/Ralph2sol/status/2080365584831696968",
-          "views": 604,
-          "likes": 41
-        },
-        {
-          "text": "gRisex! 🫡\n\nThis week gave me a record in @risextrade  points distribution\n\nI stacked a full 50 points onto my bankroll\n\nDon't forget the 12.5% boost from Ralph Goose Company 👀\n\nhttps://t.co/pOU10x0Ihr https://t.co/Eqzi72S20T",
-          "id": "2124585935119560966",
-          "url": "https://x.com/Ralph2sol/status/2124585935119560966",
-          "views": 554,
-          "likes": 42
-        },
-        {
-          "text": "gRisex! 🫡\n\nYesterday's points distribution on @risextrade just dropped\n\nGot 46 points, now sitting at 1,785 total\n\nSomehow you're still not here?\n\nRalph Goose Company is waiting for you with a boost  👀\n\nhttps://t.co/pOU10x1g6Z https://t.co/8FTfEVxzML",
-          "id": "2125466604905578973",
-          "url": "https://x.com/Ralph2sol/status/2125466604905578973",
-          "views": 538,
-          "likes": 41
         }
       ]
     },
@@ -5631,6 +5631,57 @@
       ]
     },
     {
+      "id": "1324695509223821315",
+      "name": "Cyber",
+      "handle": "CyberSpartanX",
+      "followers": 3435,
+      "avatar": "https://pbs.twimg.com/profile_images/2103433477781602304/9xs0rHba_normal.jpg",
+      "views": 10158,
+      "likes": 156,
+      "posts": 54,
+      "mentions": 54,
+      "keyword": 8,
+      "firstPost": "Tue Aug 04 07:50:11 +0000 2026",
+      "lastPost": "Sat Dec 05 08:56:54 +0000 2026",
+      "topPosts": [
+        {
+          "text": "I barely traded on @risextrade this week. $30k volume\n\nstill got 9.1 points\n\na farmer who did $1.32M got 162.9. per dollar traded, I got ~2.5x more\n\nI compared 15 farmers' week 19 receipts to see what works\n\nhere's what I found 🧵 https://t.co/KuJYfKW4oh",
+          "id": "2128085812495499482",
+          "url": "https://x.com/CyberSpartanX/status/2128085812495499482",
+          "views": 1133,
+          "likes": 23
+        },
+        {
+          "text": "Risepunks went quiet for weeks. \nNow the team is dropping hints again 👀\n\n- only 2,000 exist\n- the whitelist went to the top 300 @risextrade traders\n- floor is back at mint price\n\nhere's every clue + the rumors people are whispering 🧵 https://t.co/YSs8J0Fw8F",
+          "id": "2124786231179403651",
+          "url": "https://x.com/CyberSpartanX/status/2124786231179403651",
+          "views": 805,
+          "likes": 23
+        },
+        {
+          "text": "I am extremely happy to announce that I have become a @risextrade affiliate!\n\nIt's the best platform to trade on right now\nsoon it will be the home of all markets thanks to Fuse\n\nBest airdrop to farm right now 🪂\n\nStill invite only, my link gives you a 10% points boost 🔽 https://t.co/YtHwJh3V6Z",
+          "id": "2124814582204207162",
+          "url": "https://x.com/CyberSpartanX/status/2124814582204207162",
+          "views": 756,
+          "likes": 20
+        },
+        {
+          "text": "$900k volume on @risextrade: 221 points\n$0 volume, just holding: 18.8 points\n\none farmer traded all week. the other didn't touch a button\n\ni compared the week 18 receipts. \n\nhere's what I found out  🧵 https://t.co/in07lOXiMH",
+          "id": "2125554250189344831",
+          "url": "https://x.com/CyberSpartanX/status/2125554250189344831",
+          "views": 654,
+          "likes": 14
+        },
+        {
+          "text": "points just dropped on @risextrade\n\nweek 18 done\n200K points distributed this week\n\nI held small positions most of the week\n\n20% boost is live on 5 assets right now. \n+10% more via my link\n\nHere'show I collect them 🧵🔽 https://t.co/8ujlpFcGsO",
+          "id": "2125231798376448087",
+          "url": "https://x.com/CyberSpartanX/status/2125231798376448087",
+          "views": 574,
+          "likes": 14
+        }
+      ]
+    },
+    {
       "id": "546150959",
       "name": "Fenix Trade",
       "handle": "fenixx5x",
@@ -5930,57 +5981,6 @@
       ]
     },
     {
-      "id": "1324695509223821315",
-      "name": "Cyber",
-      "handle": "CyberSpartanX",
-      "followers": 3435,
-      "avatar": "https://pbs.twimg.com/profile_images/2103433477781602304/9xs0rHba_normal.jpg",
-      "views": 9704,
-      "likes": 149,
-      "posts": 53,
-      "mentions": 53,
-      "keyword": 8,
-      "firstPost": "Tue Aug 04 07:50:11 +0000 2026",
-      "lastPost": "Fri Dec 04 16:36:33 +0000 2026",
-      "topPosts": [
-        {
-          "text": "I barely traded on @risextrade this week. $30k volume\n\nstill got 9.1 points\n\na farmer who did $1.32M got 162.9. per dollar traded, I got ~2.5x more\n\nI compared 15 farmers' week 19 receipts to see what works\n\nhere's what I found 🧵 https://t.co/KuJYfKW4oh",
-          "id": "2128085812495499482",
-          "url": "https://x.com/CyberSpartanX/status/2128085812495499482",
-          "views": 1133,
-          "likes": 23
-        },
-        {
-          "text": "Risepunks went quiet for weeks. \nNow the team is dropping hints again 👀\n\n- only 2,000 exist\n- the whitelist went to the top 300 @risextrade traders\n- floor is back at mint price\n\nhere's every clue + the rumors people are whispering 🧵 https://t.co/YSs8J0Fw8F",
-          "id": "2124786231179403651",
-          "url": "https://x.com/CyberSpartanX/status/2124786231179403651",
-          "views": 805,
-          "likes": 23
-        },
-        {
-          "text": "I am extremely happy to announce that I have become a @risextrade affiliate!\n\nIt's the best platform to trade on right now\nsoon it will be the home of all markets thanks to Fuse\n\nBest airdrop to farm right now 🪂\n\nStill invite only, my link gives you a 10% points boost 🔽 https://t.co/YtHwJh3V6Z",
-          "id": "2124814582204207162",
-          "url": "https://x.com/CyberSpartanX/status/2124814582204207162",
-          "views": 756,
-          "likes": 20
-        },
-        {
-          "text": "$900k volume on @risextrade: 221 points\n$0 volume, just holding: 18.8 points\n\none farmer traded all week. the other didn't touch a button\n\ni compared the week 18 receipts. \n\nhere's what I found out  🧵 https://t.co/in07lOXiMH",
-          "id": "2125554250189344831",
-          "url": "https://x.com/CyberSpartanX/status/2125554250189344831",
-          "views": 654,
-          "likes": 14
-        },
-        {
-          "text": "points just dropped on @risextrade\n\nweek 18 done\n200K points distributed this week\n\nI held small positions most of the week\n\n20% boost is live on 5 assets right now. \n+10% more via my link\n\nHere'show I collect them 🧵🔽 https://t.co/8ujlpFcGsO",
-          "id": "2125231798376448087",
-          "url": "https://x.com/CyberSpartanX/status/2125231798376448087",
-          "views": 574,
-          "likes": 14
-        }
-      ]
-    },
-    {
       "id": "791962245508935681",
       "name": "myst",
       "handle": "mystcapital",
@@ -6236,6 +6236,57 @@
       ]
     },
     {
+      "id": "1698624023905611776",
+      "name": "Tarded Degen Gambler",
+      "handle": "0xTDG",
+      "followers": 14090,
+      "avatar": "https://pbs.twimg.com/profile_images/1799053956825673728/rk4RXifP_normal.jpg",
+      "views": 9297,
+      "likes": 65,
+      "posts": 17,
+      "mentions": 17,
+      "keyword": 0,
+      "firstPost": "Thu Jul 23 19:00:55 +0000 2026",
+      "lastPost": "Sat Dec 05 11:01:45 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Is everyone farming @risextrade a consensus sign for 2027 biggest airdrop atm?",
+          "id": "2104664420106571871",
+          "url": "https://x.com/0xTDG/status/2104664420106571871",
+          "views": 1616,
+          "likes": 19
+        },
+        {
+          "text": "When did @XRP rebrand to @risextrade",
+          "id": "2112466940652597750",
+          "url": "https://x.com/0xTDG/status/2112466940652597750",
+          "views": 1390,
+          "likes": 25
+        },
+        {
+          "text": "2027: @risextrade",
+          "id": "2103065465610518746",
+          "url": "https://x.com/0xTDG/status/2103065465610518746",
+          "views": 1261,
+          "likes": 7
+        },
+        {
+          "text": "Portfolio ATH was somewhere around 400k$ which is only about 87x away from me now\n\nAchievable to reach by end of the next cycle only with impecable consistency in sharing ref links to at least a few top performing protocols\n\nWhat I’m using now:\n\n1) @risextrade \nhttps://t.co/W0KNwlNl6A\n\n2) @Markets_xyz \nhttps://t.co/PIYRhJ7PyU\n\n3) @fomo \nhttps://t.co/PtehP7GcQS",
+          "id": "2092148352213270782",
+          "url": "https://x.com/0xTDG/status/2092148352213270782",
+          "views": 1004,
+          "likes": 5
+        },
+        {
+          "text": "it's been 6 weeks tradig on @risextrade and I've gathered 40 points \n\npro tip: I have gotten a lot more points for longer holds than for quick flips, by a substantial margin\n\na 1k$ account trading between 5-15k$ vol a week should give roughly 1k$ in airdrop in 6 months for a 25% TGE that goes to about 150m$, which can be extremely conservative is dex meta continues to pick up and bull market does not die in a couple of weeks or months",
+          "id": "2094873734821634064",
+          "url": "https://x.com/0xTDG/status/2094873734821634064",
+          "views": 617,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1674650641",
       "name": "hol_0x",
       "handle": "hol_0x_",
@@ -6440,6 +6491,57 @@
       ]
     },
     {
+      "id": "1642337654305062912",
+      "name": "Crypto Guruji",
+      "handle": "CryptoGurujiOG",
+      "followers": 4729,
+      "avatar": "https://pbs.twimg.com/profile_images/2074057938457800704/HQCs6PSw_normal.jpg",
+      "views": 8943,
+      "likes": 116,
+      "posts": 43,
+      "mentions": 43,
+      "keyword": 14,
+      "firstPost": "Thu Jun 25 12:39:12 +0000 2026",
+      "lastPost": "Sat Dec 05 08:48:33 +0000 2026",
+      "topPosts": [
+        {
+          "text": "RISEx Points Program Starts Tomorrow 🚀\n\nWeek 1 of the RISEx Points Program goes live on Monday, July 20.\n\nThe @risextrade team has also confirmed that early users will receive retroactive points, so if you've been using the platform before the launch, your activity won't go unrewarded.\n\nThis perp DEX has the potential to become the next big perpetuals platform like Hyperliquid and Variational. 👀\n\nGet Early Access 👇 \n\n• Visit: https://t.co/9k2JdVg6Xt\n• Connect your EVM wallet \n• Use access code 👉 guruji \n• Complete the sign-up process \n• Deposit USDC \n• Start trading to earn retroactive points \n• Use delta-neutral strategy for risk-free trading \n\n📢 Follow me for regular updates",
+          "id": "2078800865645957274",
+          "url": "https://x.com/CryptoGurujiOG/status/2078800865645957274",
+          "views": 1863,
+          "likes": 22
+        },
+        {
+          "text": "❌ Missed dYdX in 2021?\n❌ Missed Hyperliquid in 2024?\n❌ Missed Lighter in 2025?\n❌ Missed Variational in 2026?\n\n✅ Don't miss RISEx in 2027. 👀\n\nRISEx (@risextrade) is a fully on-chain Perp DEX built on RISE Chain, combining CEX-like trading speed with DeFi transparency.\n\nKey Features:\n\n• Fully on-chain order book\n• Fast trade execution\n• Perpetual futures trading\n• On-chain settlement\n• DeFi composability\n\nRISEx Points Season 1 is LIVE:\n\n• Weekly points distribution: 200K\n• Current progress: Week 20\n• Expected point value: $8–$10\n\nHere are the steps 👇\n\n→ Visit: https://t.co/v42b0hXTMP\n→ Connect your wallet\n→ Deposit USDC\n→ Start trading to earn weekly points\n→ More trading volume + OI = More points\n\nCheck my YouTube channel for a step-by-step video guide on farming RISEx points and the airdrop.\n\n#RISEx #RISExPoints #PerpDEX",
+          "id": "2128785592850817280",
+          "url": "https://x.com/CryptoGurujiOG/status/2128785592850817280",
+          "views": 1224,
+          "likes": 22
+        },
+        {
+          "text": "4 Early Perp DEXs You Shouldn't Miss 🚀\n\nThese early-stage Perp DEXs have massive airdrop potential.\n\nIf you're serious about making the huge money from perp dex airdrops, these are the projects I'd focus on before everyone else.\n\n1️⃣ RISEx (@risextrade)\n\nRISEx is a fully on-chain perpetuals exchange on @risechain, offering real-time settlement, programmable trading, flexible collateral, and seamless DeFi composability.\n\nLink: https://t.co/IJ8nKqzfRv\n\n👉 You'll need an access code to join\n\nAccess codes:\n7D4QYNN8\nJCZNZOMC\nKDEC55ZJ\nTT5BBSSK\n\n2️⃣ OndoPerps (@OndoPerps)\n\nOndoPerps is a decentralized perpetual trading platform that lets users trade tokenized stocks, indices, and commodities 24/7 with up to 20x leverage.\n\nOndo Perps is built by @OndoFinanc, a leading RWA project backed by top investors and partnered with BlackRock to bring tokenized assets on-chain.  \n\nEarn weekly USDC rewards plus Points. Points are accumulating in the background and will become visible in a future update.\n\nLink: https://t.co/MZ5uwsL1nI\n\n3️⃣ Perpl (@perpltrade) \n\nPerpl is a fully on-chain perpetual futures DEX on Monad, delivering fast execution, deep liquidity, and a CLOB-based trading experience without compromising decentralization.\n\n50,000 points are distributed daily, and $1,000,000 worth of $MON will be distributed after the 16-week campaign.\n\nLink: https://t.co/GnIV1q0G5F\n\n4️⃣ TxFlow (@TxFlow_L1) \n\n@TxFlow_L1 is an open Layer 1 with a multi-application ecosystem built around TIP Liquidity Standards, where every channel shares on-chain liquidity, settlement, and market data without bridging.\n\nTxFlow regularly launches campaigns and distributes fee credits that can be used to pay perpetual trading fees.\n\nTxFlow Points Program is launching soon, and early traders are expected to receive early user points, making this a good time to get started.\n\nLink: https://t.co/VadeIjAPsI\n\n👉 You'll need an access code to join\n\nAccess code (58 left)👉 TXGURUJI\n\nThat's all for now! I'll keep sharing regular updates on these projects.",
+          "id": "2075022974189756623",
+          "url": "https://x.com/CryptoGurujiOG/status/2075022974189756623",
+          "views": 922,
+          "likes": 16
+        },
+        {
+          "text": "RISEx – Claim 4 FREE Competition Tickets\n\n@risextrade has launched Perpkin Spice Season, a trading competition with a $50,000 guaranteed prize pool + mystery rewards!\n\nBoth old and new users can participate.\n\n📅 Competition ends: December 8, 2026\n\nAfter Variational, many people are asking what's next.\n\nMy answer is RISEx.\n\nI expect RISEx to get much more attention in the coming weeks, just like Variational did.\n\nDon't miss this opportunity!\n\nCompetition Highlights:\n\n• $50,000 guaranteed prize pool\n• 4 free tickets to claim\n• Minimum $100K trading volume required\n• Rewards paid in USDC + points within 7 days\n• All markets count: Crypto, stocks, gold, and silver\n\nHow to join 👇\n\n→ Visit: https://t.co/9k2JdVg6Xt\n→ Connect your wallet\n→ Deposit USDC\n→ Start trading to earn weekly points\n→ Open the Competition tab\n→ Join Perpkin Spice Season\n→ Claim your 4 free tickets\n\nHow are rewards calculated?\n\nYour competition score is based on three factors:\n\n• 1/3 Trading Volume Share\n• 1/3 Time-weighted Open Interest Share\n• 1/3 Positive PnL Share\n\nOnly trading activity during the competition period counts.\n\nImportant: You need at least $100,000 in trading volume during the competition to qualify for a prize. Joining and claiming tickets alone won't guarantee a reward.\n\nAfter the competition, keep farming RISEx points. \n\nCurrently, 200,000 points are distributed weekly, with 20 weeks completed so far.\n\nExpected TGE: Q2 2027.\n\nCheck my YouTube channel for a step-by-step video guide on farming RISEx points and the airdrop.\n\n#RISEx #PerpDEX #Variational",
+          "id": "2129105050282934550",
+          "url": "https://x.com/CryptoGurujiOG/status/2129105050282934550",
+          "views": 911,
+          "likes": 14
+        },
+        {
+          "text": "RISEx Retroactive Points Have Been Distributed!\n\nIf you've ever traded on @risextrade, go check your account now; you might have received retroactive points. 🎉\n\nLink: https://t.co/ZRcnTjiAmx\n\nCheck your points and share your screenshot 👇 https://t.co/JIZG1hM3IS",
+          "id": "2080299699953861038",
+          "url": "https://x.com/CryptoGurujiOG/status/2080299699953861038",
+          "views": 739,
+          "likes": 12
+        }
+      ]
+    },
+    {
       "id": "345918982",
       "name": "noorucn",
       "handle": "sportytechworld",
@@ -6487,57 +6589,6 @@
           "url": "https://x.com/sportytechworld/status/2093682681360056744",
           "views": 120,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1698624023905611776",
-      "name": "Tarded Degen Gambler",
-      "handle": "0xTDG",
-      "followers": 14097,
-      "avatar": "https://pbs.twimg.com/profile_images/1799053956825673728/rk4RXifP_normal.jpg",
-      "views": 8723,
-      "likes": 63,
-      "posts": 16,
-      "mentions": 16,
-      "keyword": 0,
-      "firstPost": "Thu Jul 23 19:00:55 +0000 2026",
-      "lastPost": "Tue Nov 24 20:14:11 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Is everyone farming @risextrade a consensus sign for 2027 biggest airdrop atm?",
-          "id": "2104664420106571871",
-          "url": "https://x.com/0xTDG/status/2104664420106571871",
-          "views": 1616,
-          "likes": 19
-        },
-        {
-          "text": "When did @XRP rebrand to @risextrade",
-          "id": "2112466940652597750",
-          "url": "https://x.com/0xTDG/status/2112466940652597750",
-          "views": 1390,
-          "likes": 25
-        },
-        {
-          "text": "2027: @risextrade",
-          "id": "2103065465610518746",
-          "url": "https://x.com/0xTDG/status/2103065465610518746",
-          "views": 1261,
-          "likes": 7
-        },
-        {
-          "text": "Portfolio ATH was somewhere around 400k$ which is only about 87x away from me now\n\nAchievable to reach by end of the next cycle only with impecable consistency in sharing ref links to at least a few top performing protocols\n\nWhat I’m using now:\n\n1) @risextrade \nhttps://t.co/W0KNwlNl6A\n\n2) @Markets_xyz \nhttps://t.co/PIYRhJ7PyU\n\n3) @fomo \nhttps://t.co/PtehP7GcQS",
-          "id": "2092148352213270782",
-          "url": "https://x.com/0xTDG/status/2092148352213270782",
-          "views": 1004,
-          "likes": 5
-        },
-        {
-          "text": "it's been 6 weeks tradig on @risextrade and I've gathered 40 points \n\npro tip: I have gotten a lot more points for longer holds than for quick flips, by a substantial margin\n\na 1k$ account trading between 5-15k$ vol a week should give roughly 1k$ in airdrop in 6 months for a 25% TGE that goes to about 150m$, which can be extremely conservative is dex meta continues to pick up and bull market does not die in a couple of weeks or months",
-          "id": "2094873734821634064",
-          "url": "https://x.com/0xTDG/status/2094873734821634064",
-          "views": 617,
-          "likes": 2
         }
       ]
     },
@@ -7013,57 +7064,6 @@
           "url": "https://x.com/PaperDegenX/status/2097346051250225560",
           "views": 342,
           "likes": 9
-        }
-      ]
-    },
-    {
-      "id": "1642337654305062912",
-      "name": "Crypto Guruji",
-      "handle": "CryptoGurujiOG",
-      "followers": 4728,
-      "avatar": "https://pbs.twimg.com/profile_images/2074057938457800704/HQCs6PSw_normal.jpg",
-      "views": 7995,
-      "likes": 100,
-      "posts": 40,
-      "mentions": 40,
-      "keyword": 12,
-      "firstPost": "Thu Jun 25 12:39:12 +0000 2026",
-      "lastPost": "Fri Dec 04 12:31:03 +0000 2026",
-      "topPosts": [
-        {
-          "text": "RISEx Points Program Starts Tomorrow 🚀\n\nWeek 1 of the RISEx Points Program goes live on Monday, July 20.\n\nThe @risextrade team has also confirmed that early users will receive retroactive points, so if you've been using the platform before the launch, your activity won't go unrewarded.\n\nThis perp DEX has the potential to become the next big perpetuals platform like Hyperliquid and Variational. 👀\n\nGet Early Access 👇 \n\n• Visit: https://t.co/9k2JdVg6Xt\n• Connect your EVM wallet \n• Use access code 👉 guruji \n• Complete the sign-up process \n• Deposit USDC \n• Start trading to earn retroactive points \n• Use delta-neutral strategy for risk-free trading \n\n📢 Follow me for regular updates",
-          "id": "2078800865645957274",
-          "url": "https://x.com/CryptoGurujiOG/status/2078800865645957274",
-          "views": 1863,
-          "likes": 22
-        },
-        {
-          "text": "❌ Missed dYdX in 2021?\n❌ Missed Hyperliquid in 2024?\n❌ Missed Lighter in 2025?\n❌ Missed Variational in 2026?\n\n✅ Don't miss RISEx in 2027. 👀\n\nRISEx (@risextrade) is a fully on-chain Perp DEX built on RISE Chain, combining CEX-like trading speed with DeFi transparency.\n\nKey Features:\n\n• Fully on-chain order book\n• Fast trade execution\n• Perpetual futures trading\n• On-chain settlement\n• DeFi composability\n\nRISEx Points Season 1 is LIVE:\n\n• Weekly points distribution: 200K\n• Current progress: Week 20\n• Expected point value: $8–$10\n\nHere are the steps 👇\n\n→ Visit: https://t.co/v42b0hXTMP\n→ Connect your wallet\n→ Deposit USDC\n→ Start trading to earn weekly points\n→ More trading volume + OI = More points\n\nCheck my YouTube channel for a step-by-step video guide on farming RISEx points and the airdrop.\n\n#RISEx #RISExPoints #PerpDEX",
-          "id": "2128785592850817280",
-          "url": "https://x.com/CryptoGurujiOG/status/2128785592850817280",
-          "views": 1224,
-          "likes": 22
-        },
-        {
-          "text": "4 Early Perp DEXs You Shouldn't Miss 🚀\n\nThese early-stage Perp DEXs have massive airdrop potential.\n\nIf you're serious about making the huge money from perp dex airdrops, these are the projects I'd focus on before everyone else.\n\n1️⃣ RISEx (@risextrade)\n\nRISEx is a fully on-chain perpetuals exchange on @risechain, offering real-time settlement, programmable trading, flexible collateral, and seamless DeFi composability.\n\nLink: https://t.co/IJ8nKqzfRv\n\n👉 You'll need an access code to join\n\nAccess codes:\n7D4QYNN8\nJCZNZOMC\nKDEC55ZJ\nTT5BBSSK\n\n2️⃣ OndoPerps (@OndoPerps)\n\nOndoPerps is a decentralized perpetual trading platform that lets users trade tokenized stocks, indices, and commodities 24/7 with up to 20x leverage.\n\nOndo Perps is built by @OndoFinanc, a leading RWA project backed by top investors and partnered with BlackRock to bring tokenized assets on-chain.  \n\nEarn weekly USDC rewards plus Points. Points are accumulating in the background and will become visible in a future update.\n\nLink: https://t.co/MZ5uwsL1nI\n\n3️⃣ Perpl (@perpltrade) \n\nPerpl is a fully on-chain perpetual futures DEX on Monad, delivering fast execution, deep liquidity, and a CLOB-based trading experience without compromising decentralization.\n\n50,000 points are distributed daily, and $1,000,000 worth of $MON will be distributed after the 16-week campaign.\n\nLink: https://t.co/GnIV1q0G5F\n\n4️⃣ TxFlow (@TxFlow_L1) \n\n@TxFlow_L1 is an open Layer 1 with a multi-application ecosystem built around TIP Liquidity Standards, where every channel shares on-chain liquidity, settlement, and market data without bridging.\n\nTxFlow regularly launches campaigns and distributes fee credits that can be used to pay perpetual trading fees.\n\nTxFlow Points Program is launching soon, and early traders are expected to receive early user points, making this a good time to get started.\n\nLink: https://t.co/VadeIjAPsI\n\n👉 You'll need an access code to join\n\nAccess code (58 left)👉 TXGURUJI\n\nThat's all for now! I'll keep sharing regular updates on these projects.",
-          "id": "2075022974189756623",
-          "url": "https://x.com/CryptoGurujiOG/status/2075022974189756623",
-          "views": 922,
-          "likes": 16
-        },
-        {
-          "text": "RISEx Retroactive Points Have Been Distributed!\n\nIf you've ever traded on @risextrade, go check your account now; you might have received retroactive points. 🎉\n\nLink: https://t.co/ZRcnTjiAmx\n\nCheck your points and share your screenshot 👇 https://t.co/JIZG1hM3IS",
-          "id": "2080299699953861038",
-          "url": "https://x.com/CryptoGurujiOG/status/2080299699953861038",
-          "views": 739,
-          "likes": 12
-        },
-        {
-          "text": "RISEx Points Go Live This Monday 🚀\n\n@risextrade is a fully on-chain perpetual DEX offering real-time settlement, programmable trading, flexible collateral, and seamless DeFi composability.\n\nIf you're farming perpetual DEX airdrops, don't miss RISEx; it could be the next big opportunity.\n\nWhy I'm bullish:\n✅ Backed by Vitalik Buterin & Sandeep Nailwal\n✅ Built on its own Layer 2, Rise\n✅ Developed by an experienced team\n\nCreate your account and start trading now to become eligible for retroactive points.\n\nHow to Start 👇\n\n• Visit: https://t.co/v42b0hYrCn\n• Connect your EVM wallet\n• Use access code 👉 guruji\n• Complete the sign-up process\n• Deposit USDC\n• Start trading to earn retroactive points\n• Use delta-neutral strategy to generate volume\n• Check your points starting this Monday\n\n📢 Follow me for regular updates",
-          "id": "2078444618551898426",
-          "url": "https://x.com/CryptoGurujiOG/status/2078444618551898426",
-          "views": 708,
-          "likes": 2
         }
       ]
     },
@@ -8262,6 +8262,57 @@
           "url": "https://x.com/Dominikz177/status/2087500690008445407",
           "views": 382,
           "likes": 4
+        }
+      ]
+    },
+    {
+      "id": "1783038208026308608",
+      "name": "Charpilled & Aznablessed",
+      "handle": "aznablessed",
+      "followers": 1952,
+      "avatar": "https://pbs.twimg.com/profile_images/2036770221185536000/kKj2a9X-_normal.jpg",
+      "views": 6292,
+      "likes": 195,
+      "posts": 27,
+      "mentions": 27,
+      "keyword": 2,
+      "firstPost": "Sat Nov 21 08:24:14 +0000 2026",
+      "lastPost": "Sat Dec 05 18:08:58 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Bangkok Binance Week \nUnofficial Milady Rave \n28th November 2026\nShadowplay \nRSVP below \n\nBrought to you by: \nFlipGo @FLIPgoTV \nRiseX @risextrade \nOurbit @ourbit \nOnramp @onrampxyz https://t.co/ScDSLs6JcK",
+          "id": "2124056276405719428",
+          "url": "https://x.com/aznablessed/status/2124056276405719428",
+          "views": 3513,
+          "likes": 78
+        },
+        {
+          "text": "Unofficial Milady Rave Bangkok Binance Week was Kino!\nThank you all for coming and supporting the event! \nSpecial thanks to our sponsors @ourbit @FLIPgoTV @onrampxyz @risextrade \nily\nmilady https://t.co/4LK6LL7d00",
+          "id": "2129254279965986889",
+          "url": "https://x.com/aznablessed/status/2129254279965986889",
+          "views": 1631,
+          "likes": 65
+        },
+        {
+          "text": "@FLIPgoTV @risextrade @ourbit @onrampxyz https://t.co/UlQUtCOO6e",
+          "id": "2124056405565227432",
+          "url": "https://x.com/aznablessed/status/2124056405565227432",
+          "views": 203,
+          "likes": 5
+        },
+        {
+          "text": "@ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 Thanks to the Auction winners who provided us with some insane content \n@InsilicoTrading\n@usecrucible\n@irigenerative\n@Prophet_lady\n@kardpay \n@axxel_ai \n@punkdotfun\n@preddytrade\n@MarketDomSol \n@GoldZipXGZ",
+          "id": "2129256786905661614",
+          "url": "https://x.com/aznablessed/status/2129256786905661614",
+          "views": 76,
+          "likes": 9
+        },
+        {
+          "text": "@DefiSummer2020 @FLIPgoTV @risextrade @ourbit @onrampxyz It flips and it goes",
+          "id": "2124072304259076460",
+          "url": "https://x.com/aznablessed/status/2124072304259076460",
+          "views": 72,
+          "likes": 2
         }
       ]
     },
@@ -11510,57 +11561,6 @@
       ]
     },
     {
-      "id": "1783038208026308608",
-      "name": "Charpilled & Aznablessed",
-      "handle": "aznablessed",
-      "followers": 1925,
-      "avatar": "https://pbs.twimg.com/profile_images/2036770221185536000/kKj2a9X-_normal.jpg",
-      "views": 4065,
-      "likes": 93,
-      "posts": 10,
-      "mentions": 10,
-      "keyword": 1,
-      "firstPost": "Sat Nov 21 08:24:14 +0000 2026",
-      "lastPost": "Fri Nov 27 09:55:41 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Bangkok Binance Week \nUnofficial Milady Rave \n28th November 2026\nShadowplay \nRSVP below \n\nBrought to you by: \nFlipGo @FLIPgoTV \nRiseX @risextrade \nOurbit @ourbit \nOnramp @onrampxyz https://t.co/ScDSLs6JcK",
-          "id": "2124056276405719428",
-          "url": "https://x.com/aznablessed/status/2124056276405719428",
-          "views": 3513,
-          "likes": 78
-        },
-        {
-          "text": "@FLIPgoTV @risextrade @ourbit @onrampxyz https://t.co/UlQUtCOO6e",
-          "id": "2124056405565227432",
-          "url": "https://x.com/aznablessed/status/2124056405565227432",
-          "views": 203,
-          "likes": 5
-        },
-        {
-          "text": "@DefiSummer2020 @FLIPgoTV @risextrade @ourbit @onrampxyz It flips and it goes",
-          "id": "2124072304259076460",
-          "url": "https://x.com/aznablessed/status/2124072304259076460",
-          "views": 72,
-          "likes": 2
-        },
-        {
-          "text": "@hashingtonwise @FLIPgoTV @risextrade @ourbit @onrampxyz Banger",
-          "id": "2124117719541035044",
-          "url": "https://x.com/aznablessed/status/2124117719541035044",
-          "views": 61,
-          "likes": 2
-        },
-        {
-          "text": "@Onlycryptonopo2 @FLIPgoTV @risextrade @ourbit @onrampxyz milady",
-          "id": "2124117663077286009",
-          "url": "https://x.com/aznablessed/status/2124117663077286009",
-          "views": 59,
-          "likes": 2
-        }
-      ]
-    },
-    {
       "id": "922550139063095298",
       "name": "BasedBuilder",
       "handle": "BasedBuilder007",
@@ -11765,6 +11765,57 @@
       ]
     },
     {
+      "id": "1856581926032957440",
+      "name": "ohim.rise",
+      "handle": "kederidiot12",
+      "followers": 273,
+      "avatar": "https://pbs.twimg.com/profile_images/2103108507235229696/d5g1Giot_normal.jpg",
+      "views": 3967,
+      "likes": 146,
+      "posts": 120,
+      "mentions": 120,
+      "keyword": 29,
+      "firstPost": "Mon Jun 08 12:35:01 +0000 2026",
+      "lastPost": "Sat Dec 05 11:15:53 +0000 2026",
+      "topPosts": [
+        {
+          "text": "If you miss the @variational, don't worry there's still @risextrade s1 ignite still running\n\njoin now \nhttps://t.co/nxJyShtqpl",
+          "id": "2100472948956201257",
+          "url": "https://x.com/kederidiot12/status/2100472948956201257",
+          "views": 344,
+          "likes": 14
+        },
+        {
+          "text": "Tell me what positions you’re opening on @risextrade ?",
+          "id": "2122220226687492586",
+          "url": "https://x.com/kederidiot12/status/2122220226687492586",
+          "views": 206,
+          "likes": 7
+        },
+        {
+          "text": "Great news for RISEx users and participants! The point distribution for the third week has been officially announced by @risextrade \n\nWeek 3 Point Allocation Details:\n\n - Total Distributed Points: 200,000 RISE Points\n - Number of Recipients: 5,910 accounts",
+          "id": "2087770776015667343",
+          "url": "https://x.com/kederidiot12/status/2087770776015667343",
+          "views": 172,
+          "likes": 14
+        },
+        {
+          "text": "To all friends, peers, and server members @risextrade \n\nPlease pay close attention! Thaiji's Discord account has currently been compromised (taken over by unauthorized parties).\n\nDon't click any link, my dc account also got kicked",
+          "id": "2089794179836813695",
+          "url": "https://x.com/kederidiot12/status/2089794179836813695",
+          "views": 164,
+          "likes": 8
+        },
+        {
+          "text": "Don't miss the @risextrade flight\n\njoin now!!!",
+          "id": "2099184271957414243",
+          "url": "https://x.com/kederidiot12/status/2099184271957414243",
+          "views": 157,
+          "likes": 7
+        }
+      ]
+    },
+    {
       "id": "1359528837839802370",
       "name": "burkka).\"莊\"🦇",
       "handle": "Butka_322",
@@ -11863,57 +11914,6 @@
           "url": "https://x.com/DegenCT/status/2115820934686978186",
           "views": 58,
           "likes": 2
-        }
-      ]
-    },
-    {
-      "id": "1856581926032957440",
-      "name": "ohim.rise",
-      "handle": "kederidiot12",
-      "followers": 274,
-      "avatar": "https://pbs.twimg.com/profile_images/2103108507235229696/d5g1Giot_normal.jpg",
-      "views": 3914,
-      "likes": 145,
-      "posts": 119,
-      "mentions": 119,
-      "keyword": 28,
-      "firstPost": "Mon Jun 08 12:35:01 +0000 2026",
-      "lastPost": "Sat Nov 28 11:03:07 +0000 2026",
-      "topPosts": [
-        {
-          "text": "If you miss the @variational, don't worry there's still @risextrade s1 ignite still running\n\njoin now \nhttps://t.co/nxJyShtqpl",
-          "id": "2100472948956201257",
-          "url": "https://x.com/kederidiot12/status/2100472948956201257",
-          "views": 344,
-          "likes": 14
-        },
-        {
-          "text": "Tell me what positions you’re opening on @risextrade ?",
-          "id": "2122220226687492586",
-          "url": "https://x.com/kederidiot12/status/2122220226687492586",
-          "views": 206,
-          "likes": 7
-        },
-        {
-          "text": "Great news for RISEx users and participants! The point distribution for the third week has been officially announced by @risextrade \n\nWeek 3 Point Allocation Details:\n\n - Total Distributed Points: 200,000 RISE Points\n - Number of Recipients: 5,910 accounts",
-          "id": "2087770776015667343",
-          "url": "https://x.com/kederidiot12/status/2087770776015667343",
-          "views": 172,
-          "likes": 14
-        },
-        {
-          "text": "To all friends, peers, and server members @risextrade \n\nPlease pay close attention! Thaiji's Discord account has currently been compromised (taken over by unauthorized parties).\n\nDon't click any link, my dc account also got kicked",
-          "id": "2089794179836813695",
-          "url": "https://x.com/kederidiot12/status/2089794179836813695",
-          "views": 164,
-          "likes": 8
-        },
-        {
-          "text": "Don't miss the @risextrade flight\n\njoin now!!!",
-          "id": "2099184271957414243",
-          "url": "https://x.com/kederidiot12/status/2099184271957414243",
-          "views": 157,
-          "likes": 7
         }
       ]
     },
@@ -16743,6 +16743,57 @@
       ]
     },
     {
+      "id": "1347992847077810180",
+      "name": "Pasta Capital",
+      "handle": "Pasta_Capital",
+      "followers": 5745,
+      "avatar": "https://pbs.twimg.com/profile_images/2117928939649687552/1aHpx-Ib_normal.jpg",
+      "views": 2317,
+      "likes": 33,
+      "posts": 5,
+      "mentions": 5,
+      "keyword": 0,
+      "firstPost": "Sat Jul 18 22:43:00 +0000 2026",
+      "lastPost": "Sat Dec 05 10:35:30 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Got a couple of interesting DMs about projects that are building which will probably have better execution cost than Lighter, the industry leader by far\n\nI also see that exchanges like @risextrade are becoming zero-fee soon so will check it out, but don't expect it to be better than Lighter\n\nAnyway, the whole post was a provocation on the state of the perps market\n\nRight now, perps are the hot thing in derivatives trading (or trading in general).\nYou can see many venues (even tradfi ones) integrating or partnering with perps platforms to offer perpetuals to their customers, as they demand.\n\nHowever, perps exchanges/brokers as they are right now have a really big flaw for sophisticated traders: their high execution costs\n\nIf you are a professional trader or a quant, or even if you traded once on a big tradfi venue, you know damn well this is the truth\n\nEven Lighter and Variational swaps (best perps venues in terms of exec costs) cannot compete with Interactive brokers $QQQ fees\n\nMost perp venues cannot compete with CFD brokers either\n\nAnd don't even make me compare it to the futures market, the gap is even larger there\n\nThe point of this post is:\n\nYes, perps are one of the best and probably the best derivative option we have to make everything tradable.\n\nBut, we have to aknowledge that as traders we are getting a really bad trade execution when compared to legacy derivatives markets\n\nWe should request more from our exchanges and from the market makers that operate there\n\nOr many, included myself, will never fully bring their trading on perps\n\nHopefully some renewed competition on this aspect will spark a race to lower execution costs and tighter liquidity\n\nPeace 🍝",
+          "id": "2128919770061783413",
+          "url": "https://x.com/Pasta_Capital/status/2128919770061783413",
+          "views": 2012,
+          "likes": 28
+        },
+        {
+          "text": "@OG_Branxi @variational_io @Lighter_xyz @DecibelTrade @extendedapp @nadoHQ @risextrade @StandX_Official @pacifica_fi @HyperliquidX This shit is fake",
+          "id": "2078611521735995605",
+          "url": "https://x.com/Pasta_Capital/status/2078611521735995605",
+          "views": 129,
+          "likes": 2
+        },
+        {
+          "text": "@OG_Branxi @variational_io @Lighter_xyz @DecibelTrade @extendedapp @nadoHQ @risextrade @StandX_Official @pacifica_fi @HyperliquidX You prove it.\nTry to actually open 100k positions on Vari and Lighter, you will see Lighter almost always has better execution",
+          "id": "2078728178000916890",
+          "url": "https://x.com/Pasta_Capital/status/2078728178000916890",
+          "views": 85,
+          "likes": 0
+        },
+        {
+          "text": "@WHODATBOY_SOL @risextrade Spreads not great",
+          "id": "2128928368909267336",
+          "url": "https://x.com/Pasta_Capital/status/2128928368909267336",
+          "views": 68,
+          "likes": 2
+        },
+        {
+          "text": "@Rakeshshawaskme @risextrade We'll see, would port a lot of my trading there if true",
+          "id": "2129162741214515296",
+          "url": "https://x.com/Pasta_Capital/status/2129162741214515296",
+          "views": 23,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1792562450186858496",
       "name": "Eugene Bulltime🕯️| PerpDEXWars.com",
       "handle": "Eugene_Bulltime",
@@ -16790,50 +16841,6 @@
           "url": "https://x.com/Eugene_Bulltime/status/2084583251591500260",
           "views": 134,
           "likes": 3
-        }
-      ]
-    },
-    {
-      "id": "1347992847077810180",
-      "name": "Pasta Capital",
-      "handle": "Pasta_Capital",
-      "followers": 5743,
-      "avatar": "https://pbs.twimg.com/profile_images/2117928939649687552/1aHpx-Ib_normal.jpg",
-      "views": 2294,
-      "likes": 32,
-      "posts": 4,
-      "mentions": 4,
-      "keyword": 0,
-      "firstPost": "Sat Jul 18 22:43:00 +0000 2026",
-      "lastPost": "Fri Dec 04 19:04:11 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Got a couple of interesting DMs about projects that are building which will probably have better execution cost than Lighter, the industry leader by far\n\nI also see that exchanges like @risextrade are becoming zero-fee soon so will check it out, but don't expect it to be better than Lighter\n\nAnyway, the whole post was a provocation on the state of the perps market\n\nRight now, perps are the hot thing in derivatives trading (or trading in general).\nYou can see many venues (even tradfi ones) integrating or partnering with perps platforms to offer perpetuals to their customers, as they demand.\n\nHowever, perps exchanges/brokers as they are right now have a really big flaw for sophisticated traders: their high execution costs\n\nIf you are a professional trader or a quant, or even if you traded once on a big tradfi venue, you know damn well this is the truth\n\nEven Lighter and Variational swaps (best perps venues in terms of exec costs) cannot compete with Interactive brokers $QQQ fees\n\nMost perp venues cannot compete with CFD brokers either\n\nAnd don't even make me compare it to the futures market, the gap is even larger there\n\nThe point of this post is:\n\nYes, perps are one of the best and probably the best derivative option we have to make everything tradable.\n\nBut, we have to aknowledge that as traders we are getting a really bad trade execution when compared to legacy derivatives markets\n\nWe should request more from our exchanges and from the market makers that operate there\n\nOr many, included myself, will never fully bring their trading on perps\n\nHopefully some renewed competition on this aspect will spark a race to lower execution costs and tighter liquidity\n\nPeace 🍝",
-          "id": "2128919770061783413",
-          "url": "https://x.com/Pasta_Capital/status/2128919770061783413",
-          "views": 2012,
-          "likes": 28
-        },
-        {
-          "text": "@OG_Branxi @variational_io @Lighter_xyz @DecibelTrade @extendedapp @nadoHQ @risextrade @StandX_Official @pacifica_fi @HyperliquidX This shit is fake",
-          "id": "2078611521735995605",
-          "url": "https://x.com/Pasta_Capital/status/2078611521735995605",
-          "views": 129,
-          "likes": 2
-        },
-        {
-          "text": "@OG_Branxi @variational_io @Lighter_xyz @DecibelTrade @extendedapp @nadoHQ @risextrade @StandX_Official @pacifica_fi @HyperliquidX You prove it.\nTry to actually open 100k positions on Vari and Lighter, you will see Lighter almost always has better execution",
-          "id": "2078728178000916890",
-          "url": "https://x.com/Pasta_Capital/status/2078728178000916890",
-          "views": 85,
-          "likes": 0
-        },
-        {
-          "text": "@WHODATBOY_SOL @risextrade Spreads not great",
-          "id": "2128928368909267336",
-          "url": "https://x.com/Pasta_Capital/status/2128928368909267336",
-          "views": 68,
-          "likes": 2
         }
       ]
     },
@@ -30180,6 +30187,57 @@
       ]
     },
     {
+      "id": "4188659184",
+      "name": "jokermt",
+      "handle": "jokermt_",
+      "followers": 1082,
+      "avatar": "https://pbs.twimg.com/profile_images/2127403258465705984/OBeE1iF5_normal.jpg",
+      "views": 750,
+      "likes": 8,
+      "posts": 6,
+      "mentions": 6,
+      "keyword": 0,
+      "firstPost": "Thu Nov 19 07:50:35 +0000 2026",
+      "lastPost": "Sat Dec 05 05:39:38 +0000 2026",
+      "topPosts": [
+        {
+          "text": "if it weren’t for @risextrade pts i probs wouldn’t have chopped myself this past 12h",
+          "id": "2128507905079185574",
+          "url": "https://x.com/jokermt_/status/2128507905079185574",
+          "views": 272,
+          "likes": 2
+        },
+        {
+          "text": "Not bad for a first full week on @risextrade. Managed to 3x my port during my time so far and it’s been fun. Hopefully this doesn’t jinx it\n\nhttps://t.co/0RMwcR2LaX https://t.co/zvFCGsD1Xt",
+          "id": "2127789583878533144",
+          "url": "https://x.com/jokermt_/status/2127789583878533144",
+          "views": 217,
+          "likes": 6
+        },
+        {
+          "text": "Will be focusing on @metricxyz and @risextrade for the time being, worth farming imo\n\nhttps://t.co/0RMwcR2LaX \nhttps://t.co/J6kYIcqN5T",
+          "id": "2123323032467095999",
+          "url": "https://x.com/jokermt_/status/2123323032467095999",
+          "views": 99,
+          "likes": 0
+        },
+        {
+          "text": "Feel like PA for coins should reflect how big of an overhang this fear was. Bullish bias for now and long on @risextrade with 10% off trading fees \n\nhttps://t.co/sIOegv5veX",
+          "id": "2127611904587940150",
+          "url": "https://x.com/jokermt_/status/2127611904587940150",
+          "views": 85,
+          "likes": 0
+        },
+        {
+          "text": "is everyone hiding in $AAPL? strength can only last for so long when the trend remains bearish \n\nputting this idea on @risextrade \n\nhttps://t.co/0RMwcR2LaX",
+          "id": "2125590839082807692",
+          "url": "https://x.com/jokermt_/status/2125590839082807692",
+          "views": 67,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1306674831417577473",
       "name": "Rimdy Weedykek",
       "handle": "CryptoRandy2",
@@ -30328,57 +30386,6 @@
           "id": "2108100019026886775",
           "url": "https://x.com/m0bolarin/status/2108100019026886775",
           "views": 45,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "4188659184",
-      "name": "jokermt",
-      "handle": "jokermt_",
-      "followers": 1083,
-      "avatar": "https://pbs.twimg.com/profile_images/2127403258465705984/OBeE1iF5_normal.jpg",
-      "views": 740,
-      "likes": 8,
-      "posts": 5,
-      "mentions": 5,
-      "keyword": 0,
-      "firstPost": "Thu Nov 19 07:50:35 +0000 2026",
-      "lastPost": "Thu Dec 03 15:13:24 +0000 2026",
-      "topPosts": [
-        {
-          "text": "if it weren’t for @risextrade pts i probs wouldn’t have chopped myself this past 12h",
-          "id": "2128507905079185574",
-          "url": "https://x.com/jokermt_/status/2128507905079185574",
-          "views": 272,
-          "likes": 2
-        },
-        {
-          "text": "Not bad for a first full week on @risextrade. Managed to 3x my port during my time so far and it’s been fun. Hopefully this doesn’t jinx it\n\nhttps://t.co/0RMwcR2LaX https://t.co/zvFCGsD1Xt",
-          "id": "2127789583878533144",
-          "url": "https://x.com/jokermt_/status/2127789583878533144",
-          "views": 217,
-          "likes": 6
-        },
-        {
-          "text": "Will be focusing on @metricxyz and @risextrade for the time being, worth farming imo\n\nhttps://t.co/0RMwcR2LaX \nhttps://t.co/J6kYIcqN5T",
-          "id": "2123323032467095999",
-          "url": "https://x.com/jokermt_/status/2123323032467095999",
-          "views": 99,
-          "likes": 0
-        },
-        {
-          "text": "Feel like PA for coins should reflect how big of an overhang this fear was. Bullish bias for now and long on @risextrade with 10% off trading fees \n\nhttps://t.co/sIOegv5veX",
-          "id": "2127611904587940150",
-          "url": "https://x.com/jokermt_/status/2127611904587940150",
-          "views": 85,
-          "likes": 0
-        },
-        {
-          "text": "is everyone hiding in $AAPL? strength can only last for so long when the trend remains bearish \n\nputting this idea on @risextrade \n\nhttps://t.co/0RMwcR2LaX",
-          "id": "2125590839082807692",
-          "url": "https://x.com/jokermt_/status/2125590839082807692",
-          "views": 67,
           "likes": 0
         }
       ]
@@ -36498,6 +36505,57 @@
       ]
     },
     {
+      "id": "1375160146729578499",
+      "name": "ovoworks 💜",
+      "handle": "OvoEmmanuel1",
+      "followers": 418,
+      "avatar": "https://pbs.twimg.com/profile_images/2123135536013430784/67P140EK_normal.jpg",
+      "views": 546,
+      "likes": 16,
+      "posts": 35,
+      "mentions": 35,
+      "keyword": 2,
+      "firstPost": "Mon Jun 08 06:46:49 +0000 2026",
+      "lastPost": "Sat Dec 05 16:13:54 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Took a loss on @risextrade shorting $ANT over the night\n\nBagged a win on @QFEX \n\nSlow and steady, accumulating points\n\n@QFEX is interesting:\n- $0 w/drawal fees\n\nI missed @variational_io cheap phase\n\nAin't missing this ✌️ https://t.co/H275ZwjK5p",
+          "id": "2126208389948596582",
+          "url": "https://x.com/OvoEmmanuel1/status/2126208389948596582",
+          "views": 51,
+          "likes": 1
+        },
+        {
+          "text": "A 1 line sentence.\n\nYOU PAY ZERO FEES ON ONLY BROKER SETTLED DEAL, WITH FUSE\n\nFuse is the latest flagship product, coming to @risextrade \n\nGoal?\nFrom 47 to 1000 markets\n\nNow is our time to position.. Thank you @sam_battenally",
+          "id": "2124360876232757355",
+          "url": "https://x.com/OvoEmmanuel1/status/2124360876232757355",
+          "views": 46,
+          "likes": 0
+        },
+        {
+          "text": "@belizardd @risextrade What's your volume?\n\nWhat's your trading style?\nDN or directional or Pair trading?\nHow long do you hold trades for?",
+          "id": "2122961847104016626",
+          "url": "https://x.com/OvoEmmanuel1/status/2122961847104016626",
+          "views": 41,
+          "likes": 0
+        },
+        {
+          "text": "@yeffjan @risextrade You're taking it all away Yeff 😭😭😭",
+          "id": "2122714562096943191",
+          "url": "https://x.com/OvoEmmanuel1/status/2122714562096943191",
+          "views": 40,
+          "likes": 1
+        },
+        {
+          "text": "@coinlikecoin @risextrade What's your trading style?\nDn or Directional or Pair trading?\nHow long do you hold\nWhat leverage do you use?",
+          "id": "2122962521908736076",
+          "url": "https://x.com/OvoEmmanuel1/status/2122962521908736076",
+          "views": 32,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1369516387379470339",
       "name": "0xHusFa.hl",
       "handle": "0xHusFa",
@@ -37802,57 +37860,6 @@
           "id": "2111093635265835065",
           "url": "https://x.com/0xn1ce/status/2111093635265835065",
           "views": 48,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1375160146729578499",
-      "name": "ovoworks 💜",
-      "handle": "OvoEmmanuel1",
-      "followers": 418,
-      "avatar": "https://pbs.twimg.com/profile_images/2123135536013430784/67P140EK_normal.jpg",
-      "views": 516,
-      "likes": 16,
-      "posts": 34,
-      "mentions": 34,
-      "keyword": 2,
-      "firstPost": "Mon Jun 08 06:46:49 +0000 2026",
-      "lastPost": "Fri Dec 04 11:25:35 +0000 2026",
-      "topPosts": [
-        {
-          "text": "Took a loss on @risextrade shorting $ANT over the night\n\nBagged a win on @QFEX \n\nSlow and steady, accumulating points\n\n@QFEX is interesting:\n- $0 w/drawal fees\n\nI missed @variational_io cheap phase\n\nAin't missing this ✌️ https://t.co/H275ZwjK5p",
-          "id": "2126208389948596582",
-          "url": "https://x.com/OvoEmmanuel1/status/2126208389948596582",
-          "views": 51,
-          "likes": 1
-        },
-        {
-          "text": "A 1 line sentence.\n\nYOU PAY ZERO FEES ON ONLY BROKER SETTLED DEAL, WITH FUSE\n\nFuse is the latest flagship product, coming to @risextrade \n\nGoal?\nFrom 47 to 1000 markets\n\nNow is our time to position.. Thank you @sam_battenally",
-          "id": "2124360876232757355",
-          "url": "https://x.com/OvoEmmanuel1/status/2124360876232757355",
-          "views": 46,
-          "likes": 0
-        },
-        {
-          "text": "@belizardd @risextrade What's your volume?\n\nWhat's your trading style?\nDN or directional or Pair trading?\nHow long do you hold trades for?",
-          "id": "2122961847104016626",
-          "url": "https://x.com/OvoEmmanuel1/status/2122961847104016626",
-          "views": 41,
-          "likes": 0
-        },
-        {
-          "text": "@yeffjan @risextrade You're taking it all away Yeff 😭😭😭",
-          "id": "2122714562096943191",
-          "url": "https://x.com/OvoEmmanuel1/status/2122714562096943191",
-          "views": 40,
-          "likes": 1
-        },
-        {
-          "text": "@coinlikecoin @risextrade What's your trading style?\nDn or Directional or Pair trading?\nHow long do you hold\nWhat leverage do you use?",
-          "id": "2122962521908736076",
-          "url": "https://x.com/OvoEmmanuel1/status/2122962521908736076",
-          "views": 32,
           "likes": 0
         }
       ]
@@ -39530,6 +39537,43 @@
       ]
     },
     {
+      "id": "51244649",
+      "name": "very WISE! (formerly known as hash from $MD 😈)",
+      "handle": "hashingtonwise",
+      "followers": 2268,
+      "avatar": "https://pbs.twimg.com/profile_images/1894487505090547712/poTlmG5m_normal.jpg",
+      "views": 481,
+      "likes": 39,
+      "posts": 3,
+      "mentions": 3,
+      "keyword": 0,
+      "firstPost": "Sat Nov 21 10:46:38 +0000 2026",
+      "lastPost": "Sat Dec 05 17:46:25 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz Will be there and handing some exclusive stickers out 💜 https://t.co/LopgpWgJ9n",
+          "id": "2124092113805820138",
+          "url": "https://x.com/hashingtonwise/status/2124092113805820138",
+          "views": 410,
+          "likes": 33
+        },
+        {
+          "text": "@FrothlessPlease @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz it’s just the vibe I bring",
+          "id": "2124100357743906895",
+          "url": "https://x.com/hashingtonwise/status/2124100357743906895",
+          "views": 41,
+          "likes": 4
+        },
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 milady",
+          "id": "2129271188199219392",
+          "url": "https://x.com/hashingtonwise/status/2129271188199219392",
+          "views": 30,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1289335094398910464",
       "name": "Rasimtahsin",
       "handle": "arici17114632",
@@ -40749,36 +40793,6 @@
           "url": "https://x.com/rohanBuilds/status/2118548853255487753",
           "views": 10,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "51244649",
-      "name": "very WISE! (formerly known as hash from $MD 😈)",
-      "handle": "hashingtonwise",
-      "followers": 2258,
-      "avatar": "https://pbs.twimg.com/profile_images/1894487505090547712/poTlmG5m_normal.jpg",
-      "views": 451,
-      "likes": 37,
-      "posts": 2,
-      "mentions": 2,
-      "keyword": 0,
-      "firstPost": "Sat Nov 21 10:46:38 +0000 2026",
-      "lastPost": "Sat Nov 21 11:19:23 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz Will be there and handing some exclusive stickers out 💜 https://t.co/LopgpWgJ9n",
-          "id": "2124092113805820138",
-          "url": "https://x.com/hashingtonwise/status/2124092113805820138",
-          "views": 410,
-          "likes": 33
-        },
-        {
-          "text": "@FrothlessPlease @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz it’s just the vibe I bring",
-          "id": "2124100357743906895",
-          "url": "https://x.com/hashingtonwise/status/2124100357743906895",
-          "views": 41,
-          "likes": 4
         }
       ]
     },
@@ -42706,6 +42720,57 @@
       ]
     },
     {
+      "id": "1302929930733449216",
+      "name": "ɹǝʇɐmɹǝqmwɔnɔ |𓆏| very poor & very retarded",
+      "handle": "REEcrawumbcut",
+      "followers": 110,
+      "avatar": "https://pbs.twimg.com/profile_images/2126043422389612544/HGvIcMs6_normal.jpg",
+      "views": 423,
+      "likes": 35,
+      "posts": 7,
+      "mentions": 7,
+      "keyword": 3,
+      "firstPost": "Thu Jun 18 16:32:10 +0000 2026",
+      "lastPost": "Sat Dec 05 11:36:55 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@nobraintrader1 @risextrade Godspeed fren, so far whole experience around RISEx feels so gud and authentic, makes one smile with excitement for ze future :&gt;",
+          "id": "2104571447629029662",
+          "url": "https://x.com/REEcrawumbcut/status/2104571447629029662",
+          "views": 115,
+          "likes": 4
+        },
+        {
+          "text": "@risextrade @AlucardTrades https://t.co/BUwcmXhsLS",
+          "id": "2110001684978041092",
+          "url": "https://x.com/REEcrawumbcut/status/2110001684978041092",
+          "views": 110,
+          "likes": 12
+        },
+        {
+          "text": "@iwantlambo @PorkVampir81506 @risextrade RISEx team u fuggin legends",
+          "id": "2115128087738544311",
+          "url": "https://x.com/REEcrawumbcut/status/2115128087738544311",
+          "views": 61,
+          "likes": 7
+        },
+        {
+          "text": "@puterw0rld @risextrade lmao ye same feel like a pussi with muh smol risk targeting amongst such giga legends, nevertheless its fun af",
+          "id": "2067646562528829765",
+          "url": "https://x.com/REEcrawumbcut/status/2067646562528829765",
+          "views": 48,
+          "likes": 4
+        },
+        {
+          "text": "@nobraintrader1 @chrisgrx_ @SkratNox @0xjune_ @0xMiaWallace @avgcryptoguy @AlucardTrades @PorkVampir81506 @risextrade @mea_xbt @ZKketamine @soldatxbt @stoicsavage @ssefXBT @notfrydoteth @PuggyTrades @blancxbt @knveth @iarbpairs @dounbug &gt;be afk a while\n&gt;log in first thing I see 40 post schizo thread by frens\n&gt;say out loud I love interacting with online anon schizophrenics \n&gt;go on a walk with big smile on face\n&gt;normie fren ask wut happened that u so happy\n&gt;*uwouldntunderstand.gif* https://t.co/NESUpB2ITi",
+          "id": "2123772093258969495",
+          "url": "https://x.com/REEcrawumbcut/status/2123772093258969495",
+          "views": 47,
+          "likes": 7
+        }
+      ]
+    },
+    {
       "id": "1450048987134898176",
       "name": "AliAlee🍚 ⛓",
       "handle": "HashimRana5454",
@@ -44133,57 +44198,6 @@
           "url": "https://x.com/smallboy683/status/2071254296125948271",
           "views": 34,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1302929930733449216",
-      "name": "ɹǝʇɐmɹǝqmwɔnɔ |𓆏| very poor & very retarded",
-      "handle": "REEcrawumbcut",
-      "followers": 105,
-      "avatar": "https://pbs.twimg.com/profile_images/1999157553029091329/0zDVAxE4_normal.jpg",
-      "views": 407,
-      "likes": 35,
-      "posts": 6,
-      "mentions": 6,
-      "keyword": 2,
-      "firstPost": "Thu Jun 18 16:32:10 +0000 2026",
-      "lastPost": "Fri Nov 20 13:34:59 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@nobraintrader1 @risextrade Godspeed fren, so far whole experience around RISEx feels so gud and authentic, makes one smile with excitement for ze future :&gt;",
-          "id": "2104571447629029662",
-          "url": "https://x.com/REEcrawumbcut/status/2104571447629029662",
-          "views": 115,
-          "likes": 4
-        },
-        {
-          "text": "@risextrade @AlucardTrades https://t.co/BUwcmXhsLS",
-          "id": "2110001684978041092",
-          "url": "https://x.com/REEcrawumbcut/status/2110001684978041092",
-          "views": 110,
-          "likes": 12
-        },
-        {
-          "text": "@iwantlambo @PorkVampir81506 @risextrade RISEx team u fuggin legends",
-          "id": "2115128087738544311",
-          "url": "https://x.com/REEcrawumbcut/status/2115128087738544311",
-          "views": 61,
-          "likes": 7
-        },
-        {
-          "text": "@puterw0rld @risextrade lmao ye same feel like a pussi with muh smol risk targeting amongst such giga legends, nevertheless its fun af",
-          "id": "2067646562528829765",
-          "url": "https://x.com/REEcrawumbcut/status/2067646562528829765",
-          "views": 48,
-          "likes": 4
-        },
-        {
-          "text": "@nobraintrader1 @chrisgrx_ @SkratNox @0xjune_ @0xMiaWallace @avgcryptoguy @AlucardTrades @PorkVampir81506 @risextrade @mea_xbt @ZKketamine @soldatxbt @stoicsavage @ssefXBT @notfrydoteth @PuggyTrades @blancxbt @knveth @iarbpairs @dounbug &gt;be afk a while\n&gt;log in first thing I see 40 post schizo thread by frens\n&gt;say out loud I love interacting with online anon schizophrenics \n&gt;go on a walk with big smile on face\n&gt;normie fren ask wut happened that u so happy\n&gt;*uwouldntunderstand.gif* https://t.co/NESUpB2ITi",
-          "id": "2123772093258969495",
-          "url": "https://x.com/REEcrawumbcut/status/2123772093258969495",
-          "views": 47,
-          "likes": 7
         }
       ]
     },
@@ -46018,6 +46032,57 @@
       ]
     },
     {
+      "id": "2011777476704296960",
+      "name": "Paul nareff",
+      "handle": "kingchacal6699",
+      "followers": 45,
+      "avatar": "https://pbs.twimg.com/profile_images/2016463815609585664/9YzuISp8_normal.jpg",
+      "views": 371,
+      "likes": 7,
+      "posts": 13,
+      "mentions": 13,
+      "keyword": 2,
+      "firstPost": "Wed Sep 16 12:28:01 +0000 2026",
+      "lastPost": "Sat Dec 05 08:46:22 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@onchainmonk @risextrade Stop talking about this bro",
+          "id": "2100520978170159472",
+          "url": "https://x.com/kingchacal6699/status/2100520978170159472",
+          "views": 83,
+          "likes": 1
+        },
+        {
+          "text": "@0xLcrgs @onchainmonk @risextrade @TxFlow_L1 Both Will be +400M fdv",
+          "id": "2125937439306903924",
+          "url": "https://x.com/kingchacal6699/status/2125937439306903924",
+          "views": 79,
+          "likes": 2
+        },
+        {
+          "text": "@Ryuzaki_SEI @TxFlow_L1 @risextrade 2$ per point",
+          "id": "2112446519458546037",
+          "url": "https://x.com/kingchacal6699/status/2112446519458546037",
+          "views": 40,
+          "likes": 0
+        },
+        {
+          "text": "@0xbeiu @QFEX @risextrade Qfex has so much wash volume and big players accumulate all the point and you criticize txflow 🤣",
+          "id": "2115759506601001458",
+          "url": "https://x.com/kingchacal6699/status/2115759506601001458",
+          "views": 28,
+          "likes": 0
+        },
+        {
+          "text": "@vish_hl @TitanExchange_ @risextrade @arcus_xyz @variational_io Txflow is better than all of those \nAnd i farm all of them",
+          "id": "2116219401758269535",
+          "url": "https://x.com/kingchacal6699/status/2116219401758269535",
+          "views": 28,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1798008783492329472",
       "name": "kim long un",
       "handle": "CarbonIntern",
@@ -47604,57 +47669,6 @@
       ]
     },
     {
-      "id": "2011777476704296960",
-      "name": "Paul nareff",
-      "handle": "kingchacal6699",
-      "followers": 43,
-      "avatar": "https://pbs.twimg.com/profile_images/2016463815609585664/9YzuISp8_normal.jpg",
-      "views": 354,
-      "likes": 6,
-      "posts": 12,
-      "mentions": 12,
-      "keyword": 1,
-      "firstPost": "Wed Sep 16 12:28:01 +0000 2026",
-      "lastPost": "Thu Nov 26 12:59:18 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@onchainmonk @risextrade Stop talking about this bro",
-          "id": "2100520978170159472",
-          "url": "https://x.com/kingchacal6699/status/2100520978170159472",
-          "views": 83,
-          "likes": 1
-        },
-        {
-          "text": "@0xLcrgs @onchainmonk @risextrade @TxFlow_L1 Both Will be +400M fdv",
-          "id": "2125937439306903924",
-          "url": "https://x.com/kingchacal6699/status/2125937439306903924",
-          "views": 79,
-          "likes": 2
-        },
-        {
-          "text": "@Ryuzaki_SEI @TxFlow_L1 @risextrade 2$ per point",
-          "id": "2112446519458546037",
-          "url": "https://x.com/kingchacal6699/status/2112446519458546037",
-          "views": 40,
-          "likes": 0
-        },
-        {
-          "text": "@0xbeiu @QFEX @risextrade Qfex has so much wash volume and big players accumulate all the point and you criticize txflow 🤣",
-          "id": "2115759506601001458",
-          "url": "https://x.com/kingchacal6699/status/2115759506601001458",
-          "views": 28,
-          "likes": 0
-        },
-        {
-          "text": "@vish_hl @TitanExchange_ @risextrade @arcus_xyz @variational_io Txflow is better than all of those \nAnd i farm all of them",
-          "id": "2116219401758269535",
-          "url": "https://x.com/kingchacal6699/status/2116219401758269535",
-          "views": 28,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1821500190312087552",
       "name": "Hyperliquid Hub",
       "handle": "Hyperliquid_Hub",
@@ -48958,6 +48972,43 @@
           "id": "2064350849950994697",
           "url": "https://x.com/kongxairdrop/status/2064350849950994697",
           "views": 18,
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1337401739679555586",
+      "name": "八哥日记",
+      "handle": "xinggao7",
+      "followers": 1949,
+      "avatar": "https://pbs.twimg.com/profile_images/1939472971636092928/41Q6OGWW_normal.jpg",
+      "views": 333,
+      "likes": 4,
+      "posts": 3,
+      "mentions": 3,
+      "keyword": 2,
+      "firstPost": "Sat Nov 28 04:42:01 +0000 2026",
+      "lastPost": "Sat Dec 05 01:00:29 +0000 2026",
+      "topPosts": [
+        {
+          "text": "看看这些项目 risex 活动才叫大方 @risextrade \n\n120万 交易量 差不多$500 收益\n\n我都是挂单 然后市价平 总消耗 差不多是200\n\n然后返佣了 15%   200-30  170\n\n也就是消耗了 $170 获得了 接近 $500 收益\n\n还有 差不多 200 多积分 https://t.co/2vVA4bguGz",
+          "id": "2126537070516826552",
+          "url": "https://x.com/xinggao7/status/2126537070516826552",
+          "views": 166,
+          "likes": 1
+        },
+        {
+          "text": "远离虚假的地方，来到愿意给真金白银的地方，risex就是愿意给真金白银的 @risextrade",
+          "id": "2129018036409745473",
+          "url": "https://x.com/xinggao7/status/2129018036409745473",
+          "views": 148,
+          "likes": 2
+        },
+        {
+          "text": "@0xBaseee @risextrade I'm just about to participate.",
+          "id": "2128375184738676945",
+          "url": "https://x.com/xinggao7/status/2128375184738676945",
+          "views": 19,
           "likes": 1
         }
       ]
@@ -51829,6 +51880,57 @@
       ]
     },
     {
+      "id": "1507802201518972934",
+      "name": "MeeLike",
+      "handle": "MeeLikeee3",
+      "followers": 29,
+      "avatar": "https://pbs.twimg.com/profile_images/2123789976382967808/pY1t0-L-_normal.jpg",
+      "views": 288,
+      "likes": 5,
+      "posts": 7,
+      "mentions": 7,
+      "keyword": 0,
+      "firstPost": "Tue Nov 10 18:47:34 +0000 2026",
+      "lastPost": "Sat Dec 05 15:30:01 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@risextrade So there are only 36 winners, and won't everyone get some small bonus in the form of points? That only sounds interesting for super-large-volume players like whales.",
+          "id": "2124808303792337182",
+          "url": "https://x.com/MeeLikeee3/status/2124808303792337182",
+          "views": 181,
+          "likes": 3
+        },
+        {
+          "text": "@risextrade Okay, it`s cool",
+          "id": "2124870669582172430",
+          "url": "https://x.com/MeeLikeee3/status/2124870669582172430",
+          "views": 24,
+          "likes": 0
+        },
+        {
+          "text": "I've significantly increased my trading volume on @risextrade  over the last two days. In my opinion, we're near the bottom now, and we can farm projects. Farm until the end of Q2. The market will be much more favorable for the market, and project valuations will be good.\n\nI previously posted that a bear market was coming, and I was right. Now I'm considering the time to build positions, and through bloodshed and red bars, we need to make potential 3-5x gains on the highs to sell.\n\nEveryone was expecting a decline, but how can we expect a decline on positive news? We really need terrible news to decimate the market! Everyone, don't lose me.🫰",
+          "id": "2129236858903146747",
+          "url": "https://x.com/MeeLikeee3/status/2129236858903146747",
+          "views": 24,
+          "likes": 1
+        },
+        {
+          "text": "@LyfherCrypto @risextrade You will get 46-49 points, my prediction",
+          "id": "2124933561056944632",
+          "url": "https://x.com/MeeLikeee3/status/2124933561056944632",
+          "views": 21,
+          "likes": 1
+        },
+        {
+          "text": "@yekaza123 @risextrade Will you tell me what you did?",
+          "id": "2120226878677987330",
+          "url": "https://x.com/MeeLikeee3/status/2120226878677987330",
+          "views": 17,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1541296224",
       "name": "Fausta(Ø,G) ꧁IP꧂",
       "handle": "BumeraBg_O_A_D",
@@ -53739,57 +53841,6 @@
       ]
     },
     {
-      "id": "1507802201518972934",
-      "name": "MeeLike",
-      "handle": "MeeLikeee3",
-      "followers": 27,
-      "avatar": "https://pbs.twimg.com/profile_images/2123789976382967808/pY1t0-L-_normal.jpg",
-      "views": 264,
-      "likes": 4,
-      "posts": 6,
-      "mentions": 6,
-      "keyword": 0,
-      "firstPost": "Tue Nov 10 18:47:34 +0000 2026",
-      "lastPost": "Fri Nov 27 19:30:53 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@risextrade So there are only 36 winners, and won't everyone get some small bonus in the form of points? That only sounds interesting for super-large-volume players like whales.",
-          "id": "2124808303792337182",
-          "url": "https://x.com/MeeLikeee3/status/2124808303792337182",
-          "views": 181,
-          "likes": 3
-        },
-        {
-          "text": "@risextrade Okay, it`s cool",
-          "id": "2124870669582172430",
-          "url": "https://x.com/MeeLikeee3/status/2124870669582172430",
-          "views": 24,
-          "likes": 0
-        },
-        {
-          "text": "@LyfherCrypto @risextrade You will get 46-49 points, my prediction",
-          "id": "2124933561056944632",
-          "url": "https://x.com/MeeLikeee3/status/2124933561056944632",
-          "views": 21,
-          "likes": 1
-        },
-        {
-          "text": "@yekaza123 @risextrade Will you tell me what you did?",
-          "id": "2120226878677987330",
-          "url": "https://x.com/MeeLikeee3/status/2120226878677987330",
-          "views": 17,
-          "likes": 0
-        },
-        {
-          "text": "@its0xMochi @risextrade @sam_battenally What were the costs?",
-          "id": "2125526891599700266",
-          "url": "https://x.com/MeeLikeee3/status/2125526891599700266",
-          "views": 13,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1341695270497742848",
       "name": "Emre",
       "handle": "mr_karahanl",
@@ -55279,6 +55330,57 @@
           "url": "https://x.com/0xsagor_20/status/2112551960343945495",
           "views": 27,
           "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1944295372761051136",
+      "name": "Ayaan",
+      "handle": "0xayaan_",
+      "followers": 1228,
+      "avatar": "https://pbs.twimg.com/profile_images/2071175651898585088/ffYi8rx3_normal.jpg",
+      "views": 252,
+      "likes": 4,
+      "posts": 5,
+      "mentions": 5,
+      "keyword": 2,
+      "firstPost": "Mon Nov 16 05:59:42 +0000 2026",
+      "lastPost": "Sat Dec 05 15:30:53 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@AirdropDuyuru @variational_io @risextrade @arcus_xyz @TxFlow_L1 @pacifica_fi @reya_xyz @hibachi_xyz Pre rich",
+          "id": "2127028686398582992",
+          "url": "https://x.com/0xayaan_/status/2127028686398582992",
+          "views": 123,
+          "likes": 2
+        },
+        {
+          "text": "@capy_onchain @QFEX @TxFlow_L1 @popdex_ @risextrade Tx flow and risex. Now give me $1000.",
+          "id": "2122207967634395505",
+          "url": "https://x.com/0xayaan_/status/2122207967634395505",
+          "views": 42,
+          "likes": 1
+        },
+        {
+          "text": "@deTEfabulaNar_ @risextrade @TxFlow_L1 Do u have a bot for this strategy?",
+          "id": "2126295919671070862",
+          "url": "https://x.com/0xayaan_/status/2126295919671070862",
+          "views": 37,
+          "likes": 1
+        },
+        {
+          "text": "@risextrade @0x_snatch @sam_battenally Risex your limits",
+          "id": "2123737794418036975",
+          "url": "https://x.com/0xayaan_/status/2123737794418036975",
+          "views": 31,
+          "likes": 0
+        },
+        {
+          "text": "@HyprEarn @risextrade Wen @TxFlow_L1",
+          "id": "2129237080006148445",
+          "url": "https://x.com/0xayaan_/status/2129237080006148445",
+          "views": 19,
+          "likes": 0
         }
       ]
     },
@@ -57847,50 +57949,6 @@
           "url": "https://x.com/TheMossad_0310/status/2105123836647678160",
           "views": 23,
           "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "1944295372761051136",
-      "name": "Ayaan",
-      "handle": "0xayaan_",
-      "followers": 1231,
-      "avatar": "https://pbs.twimg.com/profile_images/2071175651898585088/ffYi8rx3_normal.jpg",
-      "views": 233,
-      "likes": 4,
-      "posts": 4,
-      "mentions": 4,
-      "keyword": 2,
-      "firstPost": "Mon Nov 16 05:59:42 +0000 2026",
-      "lastPost": "Sun Nov 29 13:15:31 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@AirdropDuyuru @variational_io @risextrade @arcus_xyz @TxFlow_L1 @pacifica_fi @reya_xyz @hibachi_xyz Pre rich",
-          "id": "2127028686398582992",
-          "url": "https://x.com/0xayaan_/status/2127028686398582992",
-          "views": 123,
-          "likes": 2
-        },
-        {
-          "text": "@capy_onchain @QFEX @TxFlow_L1 @popdex_ @risextrade Tx flow and risex. Now give me $1000.",
-          "id": "2122207967634395505",
-          "url": "https://x.com/0xayaan_/status/2122207967634395505",
-          "views": 42,
-          "likes": 1
-        },
-        {
-          "text": "@deTEfabulaNar_ @risextrade @TxFlow_L1 Do u have a bot for this strategy?",
-          "id": "2126295919671070862",
-          "url": "https://x.com/0xayaan_/status/2126295919671070862",
-          "views": 37,
-          "likes": 1
-        },
-        {
-          "text": "@risextrade @0x_snatch @sam_battenally Risex your limits",
-          "id": "2123737794418036975",
-          "url": "https://x.com/0xayaan_/status/2123737794418036975",
-          "views": 31,
-          "likes": 0
         }
       ]
     },
@@ -61572,6 +61630,29 @@
       ]
     },
     {
+      "id": "924134809",
+      "name": "ultra",
+      "handle": "0x_ultra",
+      "followers": 51110,
+      "avatar": "https://pbs.twimg.com/profile_images/1998285506875170816/3Kyh9XvI_normal.png",
+      "views": 210,
+      "likes": 4,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 17:11:07 +0000 2026",
+      "lastPost": "Sat Dec 05 17:11:07 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 beautiful event",
+          "id": "2129262302016737682",
+          "url": "https://x.com/0x_ultra/status/2129262302016737682",
+          "views": 210,
+          "likes": 4
+        }
+      ]
+    },
+    {
       "id": "1861398237107888128",
       "name": "ivee",
       "handle": "ivee_web",
@@ -62951,6 +63032,57 @@
           "url": "https://x.com/0xrockgg/status/2121975447550570930",
           "views": 3,
           "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "377874650",
+      "name": "majin 🪲",
+      "handle": "memebrained",
+      "followers": 4286,
+      "avatar": "https://pbs.twimg.com/profile_images/1973778880164245504/8xKawOC-_normal.jpg",
+      "views": 202,
+      "likes": 10,
+      "posts": 6,
+      "mentions": 6,
+      "keyword": 0,
+      "firstPost": "Sat Nov 21 09:42:42 +0000 2026",
+      "lastPost": "Sat Dec 05 18:07:53 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @DefiSummer2020 @FLIPgoTV @risextrade @ourbit @onrampxyz you can (not) miss out",
+          "id": "2124076023264489746",
+          "url": "https://x.com/memebrained/status/2124076023264489746",
+          "views": 66,
+          "likes": 1
+        },
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 can’t wait for 4th impact \nmilady",
+          "id": "2129262355221742071",
+          "url": "https://x.com/memebrained/status/2129262355221742071",
+          "views": 42,
+          "likes": 1
+        },
+        {
+          "text": "@aznablessed @0xmadeleineee @FLIPgoTV @risextrade @ourbit @onrampxyz milady",
+          "id": "2124417960857272337",
+          "url": "https://x.com/memebrained/status/2124417960857272337",
+          "views": 30,
+          "likes": 2
+        },
+        {
+          "text": "@hashingtonwise @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz Let’s trade stickers!",
+          "id": "2124185995751129397",
+          "url": "https://x.com/memebrained/status/2124185995751129397",
+          "views": 26,
+          "likes": 2
+        },
+        {
+          "text": "@snafudefi @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz milady",
+          "id": "2124185929862791269",
+          "url": "https://x.com/memebrained/status/2124185929862791269",
+          "views": 26,
+          "likes": 2
         }
       ]
     },
@@ -66261,36 +66393,6 @@
           "url": "https://x.com/cemalmirac1/status/2124173364776542607",
           "views": 185,
           "likes": 2
-        }
-      ]
-    },
-    {
-      "id": "1337401739679555586",
-      "name": "八哥日记",
-      "handle": "xinggao7",
-      "followers": 1953,
-      "avatar": "https://pbs.twimg.com/profile_images/1939472971636092928/41Q6OGWW_normal.jpg",
-      "views": 185,
-      "likes": 2,
-      "posts": 2,
-      "mentions": 2,
-      "keyword": 1,
-      "firstPost": "Sat Nov 28 04:42:01 +0000 2026",
-      "lastPost": "Thu Dec 03 06:26:01 +0000 2026",
-      "topPosts": [
-        {
-          "text": "看看这些项目 risex 活动才叫大方 @risextrade \n\n120万 交易量 差不多$500 收益\n\n我都是挂单 然后市价平 总消耗 差不多是200\n\n然后返佣了 15%   200-30  170\n\n也就是消耗了 $170 获得了 接近 $500 收益\n\n还有 差不多 200 多积分 https://t.co/2vVA4bguGz",
-          "id": "2126537070516826552",
-          "url": "https://x.com/xinggao7/status/2126537070516826552",
-          "views": 166,
-          "likes": 1
-        },
-        {
-          "text": "@0xBaseee @risextrade I'm just about to participate.",
-          "id": "2128375184738676945",
-          "url": "https://x.com/xinggao7/status/2128375184738676945",
-          "views": 19,
-          "likes": 1
         }
       ]
     },
@@ -74735,50 +74837,6 @@
       ]
     },
     {
-      "id": "377874650",
-      "name": "majin 🪲",
-      "handle": "memebrained",
-      "followers": 4202,
-      "avatar": "https://pbs.twimg.com/profile_images/1973778880164245504/8xKawOC-_normal.jpg",
-      "views": 148,
-      "likes": 7,
-      "posts": 4,
-      "mentions": 4,
-      "keyword": 0,
-      "firstPost": "Sat Nov 21 09:42:42 +0000 2026",
-      "lastPost": "Sun Nov 22 08:21:26 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@aznablessed @DefiSummer2020 @FLIPgoTV @risextrade @ourbit @onrampxyz you can (not) miss out",
-          "id": "2124076023264489746",
-          "url": "https://x.com/memebrained/status/2124076023264489746",
-          "views": 66,
-          "likes": 1
-        },
-        {
-          "text": "@aznablessed @0xmadeleineee @FLIPgoTV @risextrade @ourbit @onrampxyz milady",
-          "id": "2124417960857272337",
-          "url": "https://x.com/memebrained/status/2124417960857272337",
-          "views": 30,
-          "likes": 2
-        },
-        {
-          "text": "@hashingtonwise @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz Let’s trade stickers!",
-          "id": "2124185995751129397",
-          "url": "https://x.com/memebrained/status/2124185995751129397",
-          "views": 26,
-          "likes": 2
-        },
-        {
-          "text": "@snafudefi @aznablessed @FLIPgoTV @risextrade @ourbit @onrampxyz milady",
-          "id": "2124185929862791269",
-          "url": "https://x.com/memebrained/status/2124185929862791269",
-          "views": 26,
-          "likes": 2
-        }
-      ]
-    },
-    {
       "id": "1579481870164627456",
       "name": ".Sachîn",
       "handle": "0x_Sachin",
@@ -77650,6 +77708,50 @@
           "url": "https://x.com/Ouleh_XBT/status/2112544830261981478",
           "views": 19,
           "likes": 3
+        }
+      ]
+    },
+    {
+      "id": "1444575038284255232",
+      "name": "VENOM",
+      "handle": "9Xvenom",
+      "followers": 6879,
+      "avatar": "https://pbs.twimg.com/profile_images/2092197867331235840/zjNv3jpc_normal.jpg",
+      "views": 139,
+      "likes": 3,
+      "posts": 4,
+      "mentions": 4,
+      "keyword": 0,
+      "firstPost": "Mon Oct 05 05:52:39 +0000 2026",
+      "lastPost": "Sat Dec 05 06:51:50 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@0xchewa @Lighter_xyz @risextrade @arcus_xyz @variational_io I deposited $500+ in DEXs to farm",
+          "id": "2109663835070378059",
+          "url": "https://x.com/9Xvenom/status/2109663835070378059",
+          "views": 51,
+          "likes": 1
+        },
+        {
+          "text": "@CryptoGurujiOG @risextrade Solid 💪🏻🔥",
+          "id": "2129106454540112132",
+          "url": "https://x.com/9Xvenom/status/2129106454540112132",
+          "views": 39,
+          "likes": 1
+        },
+        {
+          "text": "@0xchewa @Lighter_xyz @risextrade @arcus_xyz @variational_io Farming rn arcus and variational",
+          "id": "2109666535723950353",
+          "url": "https://x.com/9Xvenom/status/2109666535723950353",
+          "views": 35,
+          "likes": 1
+        },
+        {
+          "text": "@orihimexweb3 @arcus_xyz @OndoPerps @risextrade @TxFlow_L1 @DecibelTrade @Canborsa_DEX @01Exchange @nadoHQ @StandX_Official @bulktrade Perp fatigue",
+          "id": "2106985902719598819",
+          "url": "https://x.com/9Xvenom/status/2106985902719598819",
+          "views": 14,
+          "likes": 0
         }
       ]
     },
@@ -92939,43 +93041,6 @@
       ]
     },
     {
-      "id": "1444575038284255232",
-      "name": "VENOM",
-      "handle": "9Xvenom",
-      "followers": 3426,
-      "avatar": "https://pbs.twimg.com/profile_images/2092197867331235840/zjNv3jpc_normal.jpg",
-      "views": 100,
-      "likes": 2,
-      "posts": 3,
-      "mentions": 3,
-      "keyword": 0,
-      "firstPost": "Mon Oct 05 05:52:39 +0000 2026",
-      "lastPost": "Mon Oct 12 15:24:32 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@0xchewa @Lighter_xyz @risextrade @arcus_xyz @variational_io I deposited $500+ in DEXs to farm",
-          "id": "2109663835070378059",
-          "url": "https://x.com/9Xvenom/status/2109663835070378059",
-          "views": 51,
-          "likes": 1
-        },
-        {
-          "text": "@0xchewa @Lighter_xyz @risextrade @arcus_xyz @variational_io Farming rn arcus and variational",
-          "id": "2109666535723950353",
-          "url": "https://x.com/9Xvenom/status/2109666535723950353",
-          "views": 35,
-          "likes": 1
-        },
-        {
-          "text": "@orihimexweb3 @arcus_xyz @OndoPerps @risextrade @TxFlow_L1 @DecibelTrade @Canborsa_DEX @01Exchange @nadoHQ @StandX_Official @bulktrade Perp fatigue",
-          "id": "2106985902719598819",
-          "url": "https://x.com/9Xvenom/status/2106985902719598819",
-          "views": 14,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1785987450671976448",
       "name": "Ren",
       "handle": "rencandle",
@@ -94866,6 +94931,29 @@
           "url": "https://x.com/Ump113/status/2107800710188302345",
           "views": 27,
           "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1235833746676281345",
+      "name": "Zloth",
+      "handle": "Slozloth",
+      "followers": 1290,
+      "avatar": "https://pbs.twimg.com/profile_images/1974049213479784448/MnXfzCwV_normal.jpg",
+      "views": 95,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 14:35:10 +0000 2026",
+      "lastPost": "Sat Dec 05 14:35:10 +0000 2026",
+      "topPosts": [
+        {
+          "text": "Wat 🤣 @risextrade https://t.co/XwqpA9oiku",
+          "id": "2129223055599976512",
+          "url": "https://x.com/Slozloth/status/2129223055599976512",
+          "views": 95,
+          "likes": 0
         }
       ]
     },
@@ -126263,6 +126351,59 @@
       ]
     },
     {
+      "id": "2082681976755216384",
+      "name": "Danish",
+      "handle": "Danishalpha00",
+      "followers": 60,
+      "avatar": "https://pbs.twimg.com/profile_images/2082682731314786305/wlUyCUZe_normal.jpg",
+      "views": 52,
+      "likes": 3,
+      "posts": 2,
+      "mentions": 2,
+      "keyword": 0,
+      "firstPost": "Wed Dec 02 14:55:08 +0000 2026",
+      "lastPost": "Sat Dec 05 23:02:39 +0000 2026",
+      "topPosts": [
+        {
+          "text": "If you are farming @variational_io , better to be setup for next $VAR . It's @risextrade .\n\nWe have already seen many perp dexs like @HyperliquidX , @Lighter_xyz , @Aster_DEX doing solid airdrop , this can do solid as well.\n\nuser boost 15%\n\nhttps://t.co/LqUZMaWphR\nCode: vegeta",
+          "id": "2129350770026049792",
+          "url": "https://x.com/Danishalpha00/status/2129350770026049792",
+          "views": 42,
+          "likes": 2
+        },
+        {
+          "text": "After @variational_io TGE , Most volume will be going to 2 perp dexs.\n\n@TxFlow_L1 and @risextrade . Get position on both of these right now we are early . 15% BOOST on points.\n\n:- https://t.co/HB6aaP6hZl\n\n:-https://t.co/LqUZMaWphR \n\n@extendedapp already did there TGE",
+          "id": "2128140919279091818",
+          "url": "https://x.com/Danishalpha00/status/2128140919279091818",
+          "views": 10,
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1463716083668508682",
+      "name": "floppa",
+      "handle": "gryptocaracal",
+      "followers": 5013,
+      "avatar": "https://pbs.twimg.com/profile_images/2037094038835519488/Ulf7xeFk_normal.jpg",
+      "views": 52,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 17:22:50 +0000 2026",
+      "lastPost": "Sat Dec 05 17:22:50 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @memebrained @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 ily",
+          "id": "2129265252030415318",
+          "url": "https://x.com/gryptocaracal/status/2129265252030415318",
+          "views": 52,
+          "likes": 1
+        }
+      ]
+    },
+    {
       "id": "1208207696891129861",
       "name": "mohamad",
       "handle": "Mohamadrezaa14",
@@ -131707,6 +131848,29 @@
           "url": "https://x.com/aaalex/status/2127782524680024542",
           "views": 47,
           "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1845528170713206784",
+      "name": "Market Dominance",
+      "handle": "MarketDomSol",
+      "followers": 2208,
+      "avatar": "https://pbs.twimg.com/profile_images/2027175945212473344/s-9lVZGB_normal.jpg",
+      "views": 47,
+      "likes": 6,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 17:15:47 +0000 2026",
+      "lastPost": "Sat Dec 05 17:15:47 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 @InsilicoTrading @usecrucible @irigenerative @Prophet_lady @kardpay @axxel_ai @punkdotfun @preddytrade @goldzipxgz 💜 https://t.co/7LAHI39cnK",
+          "id": "2129263479559479641",
+          "url": "https://x.com/MarketDomSol/status/2129263479559479641",
+          "views": 47,
+          "likes": 6
         }
       ]
     },
@@ -140412,6 +140576,29 @@
       ]
     },
     {
+      "id": "4281824481",
+      "name": "kris.gmg",
+      "handle": "godemodegame",
+      "followers": 2811,
+      "avatar": "https://pbs.twimg.com/profile_images/2115711909521666049/1OITW5U5_normal.jpg",
+      "views": 40,
+      "likes": 2,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 17:02:52 +0000 2026",
+      "lastPost": "Sat Dec 05 17:02:52 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 meow",
+          "id": "2129260226788614211",
+          "url": "https://x.com/godemodegame/status/2129260226788614211",
+          "views": 40,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "2993752443",
       "name": "Cube🧊",
       "handle": "cubeOnChain",
@@ -144117,6 +144304,36 @@
           "id": "2089580158747550145",
           "url": "https://x.com/tokenquest_/status/2089580158747550145",
           "views": 16,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1904263874070605824",
+      "name": "Catcher of your mind",
+      "handle": "Scratcherrrr",
+      "followers": 1279,
+      "avatar": "https://pbs.twimg.com/profile_images/2102221096929873920/w78T8cWJ_normal.jpg",
+      "views": 37,
+      "likes": 1,
+      "posts": 2,
+      "mentions": 2,
+      "keyword": 1,
+      "firstPost": "Sat Nov 14 01:25:13 +0000 2026",
+      "lastPost": "Sat Dec 05 00:17:16 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@dimix111 @risextrade Risex? any thing new, i will test it &lt;D",
+          "id": "2121414116187222075",
+          "url": "https://x.com/Scratcherrrr/status/2121414116187222075",
+          "views": 24,
+          "likes": 1
+        },
+        {
+          "text": "@dreykon_xyz @risextrade still farming that stuff",
+          "id": "2129007158876340646",
+          "url": "https://x.com/Scratcherrrr/status/2129007158876340646",
+          "views": 13,
           "likes": 0
         }
       ]
@@ -149593,6 +149810,50 @@
           "url": "https://x.com/0xnagifr/status/2125934874637021380",
           "views": 33,
           "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "1900750052592680961",
+      "name": "LOCKcripto",
+      "handle": "LKcripto",
+      "followers": 34,
+      "avatar": "https://pbs.twimg.com/profile_images/1900750333275426816/DKI1YdSP_normal.jpg",
+      "views": 33,
+      "likes": 0,
+      "posts": 4,
+      "mentions": 4,
+      "keyword": 1,
+      "firstPost": "Thu Jun 25 00:39:47 +0000 2026",
+      "lastPost": "Sat Dec 05 08:03:56 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff If there's a good opportunity in any of therm, I'm in.",
+          "id": "2069943603611263251",
+          "url": "https://x.com/LKcripto/status/2069943603611263251",
+          "views": 18,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @risextrade Novelty is always good. I'll be here.",
+          "id": "2128709954559513022",
+          "url": "https://x.com/LKcripto/status/2128709954559513022",
+          "views": 6,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @risextrade Interesting",
+          "id": "2124761014411448490",
+          "url": "https://x.com/LKcripto/status/2124761014411448490",
+          "views": 5,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @risextrade Risex growing.",
+          "id": "2129124601170997563",
+          "url": "https://x.com/LKcripto/status/2129124601170997563",
+          "views": 4,
+          "likes": 0
         }
       ]
     },
@@ -155320,43 +155581,6 @@
       ]
     },
     {
-      "id": "1900750052592680961",
-      "name": "LOCKcripto",
-      "handle": "LKcripto",
-      "followers": 34,
-      "avatar": "https://pbs.twimg.com/profile_images/1900750333275426816/DKI1YdSP_normal.jpg",
-      "views": 29,
-      "likes": 0,
-      "posts": 3,
-      "mentions": 3,
-      "keyword": 0,
-      "firstPost": "Thu Jun 25 00:39:47 +0000 2026",
-      "lastPost": "Fri Dec 04 04:36:17 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff If there's a good opportunity in any of therm, I'm in.",
-          "id": "2069943603611263251",
-          "url": "https://x.com/LKcripto/status/2069943603611263251",
-          "views": 18,
-          "likes": 0
-        },
-        {
-          "text": "@rodrigomcrypto @risextrade Novelty is always good. I'll be here.",
-          "id": "2128709954559513022",
-          "url": "https://x.com/LKcripto/status/2128709954559513022",
-          "views": 6,
-          "likes": 0
-        },
-        {
-          "text": "@rodrigomcrypto @risextrade Interesting",
-          "id": "2124761014411448490",
-          "url": "https://x.com/LKcripto/status/2124761014411448490",
-          "views": 5,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1576793669427945473",
       "name": "PsychoKiller",
       "handle": "premium_pst",
@@ -159163,6 +159387,29 @@
           "url": "https://x.com/Kripto_Jo/status/2128475644354793832",
           "views": 27,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1895532160691404800",
+      "name": "punk.fun",
+      "handle": "punkdotfun",
+      "followers": 764,
+      "avatar": "https://pbs.twimg.com/profile_images/2043323385401524224/cnu6g1x5_normal.jpg",
+      "views": 27,
+      "likes": 1,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 21:37:10 +0000 2026",
+      "lastPost": "Sat Dec 05 21:37:10 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@MarketDomSol @aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 @InsilicoTrading @usecrucible @irigenerative @Prophet_lady @kardpay @axxel_ai @preddytrade @goldzipxgz i was told never to say the safe words\n\nall 12",
+          "id": "2129329257671176396",
+          "url": "https://x.com/punkdotfun/status/2129329257671176396",
+          "views": 27,
+          "likes": 1
         }
       ]
     },
@@ -164645,29 +164892,6 @@
       ]
     },
     {
-      "id": "1904263874070605824",
-      "name": "Catcher of your mind",
-      "handle": "Scratcherrrr",
-      "followers": 1254,
-      "avatar": "https://pbs.twimg.com/profile_images/2102221096929873920/w78T8cWJ_normal.jpg",
-      "views": 24,
-      "likes": 1,
-      "posts": 1,
-      "mentions": 1,
-      "keyword": 1,
-      "firstPost": "Sat Nov 14 01:25:13 +0000 2026",
-      "lastPost": "Sat Nov 14 01:25:13 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@dimix111 @risextrade Risex? any thing new, i will test it &lt;D",
-          "id": "2121414116187222075",
-          "url": "https://x.com/Scratcherrrr/status/2121414116187222075",
-          "views": 24,
-          "likes": 1
-        }
-      ]
-    },
-    {
       "id": "1390155056528379909",
       "name": "0x",
       "handle": "0xcatuchiha",
@@ -165003,6 +165227,29 @@
           "url": "https://x.com/sneralan/status/2127153043552792661",
           "views": 24,
           "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1724669898214055936",
+      "name": "big dan",
+      "handle": "0xbigdan",
+      "followers": 293,
+      "avatar": "https://pbs.twimg.com/profile_images/1979523995163566080/6LSOyU6T_normal.jpg",
+      "views": 24,
+      "likes": 3,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 18:00:47 +0000 2026",
+      "lastPost": "Sat Dec 05 18:00:47 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @memebrained @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 ily\nmilady",
+          "id": "2129274800569012524",
+          "url": "https://x.com/0xbigdan/status/2129274800569012524",
+          "views": 24,
+          "likes": 3
         }
       ]
     },
@@ -175214,6 +175461,29 @@
       ]
     },
     {
+      "id": "1923378982709493760",
+      "name": "KK™",
+      "handle": "neverofflin3",
+      "followers": 452,
+      "avatar": "https://pbs.twimg.com/profile_images/2044043548891217920/95ZFze9__normal.jpg",
+      "views": 19,
+      "likes": 2,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 17:56:47 +0000 2026",
+      "lastPost": "Sat Dec 05 17:56:47 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@aznablessed @ourbit @FLIPgoTV @onrampxyz @risextrade @remiliacorp333 @MiladyMaker333 ❤️❤️❤️❤️",
+          "id": "2129273795462807760",
+          "url": "https://x.com/neverofflin3/status/2129273795462807760",
+          "views": 19,
+          "likes": 2
+        }
+      ]
+    },
+    {
       "id": "1074017783455846401",
       "name": "Truefitment (❖,❖)",
       "handle": "Truefitmen",
@@ -177608,6 +177878,29 @@
           "id": "2115498822478799332",
           "url": "https://x.com/Realwhales_/status/2115498822478799332",
           "views": 4,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1050881051214733312",
+      "name": "Mr. MajidNVR96",
+      "handle": "MrMajidNVR96",
+      "followers": 1673,
+      "avatar": "https://pbs.twimg.com/profile_images/1986098013769478144/60ou3KRu_normal.jpg",
+      "views": 18,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 15:44:22 +0000 2026",
+      "lastPost": "Sat Dec 05 15:44:22 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@HyprEarn @risextrade I'm afraid to open a position bro🤣",
+          "id": "2129240469771079718",
+          "url": "https://x.com/MrMajidNVR96/status/2129240469771079718",
+          "views": 18,
           "likes": 0
         }
       ]
@@ -182297,6 +182590,43 @@
       ]
     },
     {
+      "id": "1760599454271336448",
+      "name": "Benedito",
+      "handle": "benedito_h43258",
+      "followers": 142,
+      "avatar": "https://pbs.twimg.com/profile_images/1969108272683646976/NVML37pm_normal.jpg",
+      "views": 16,
+      "likes": 0,
+      "posts": 3,
+      "mentions": 3,
+      "keyword": 0,
+      "firstPost": "Thu Jun 25 03:08:50 +0000 2026",
+      "lastPost": "Sat Dec 05 04:15:16 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@rodrigomcrypto @risextrade airdrop szn never sleeps, good roundup man",
+          "id": "2124709897509953711",
+          "url": "https://x.com/benedito_h43258/status/2124709897509953711",
+          "views": 9,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff gm Rodrigo",
+          "id": "2069981114685403395",
+          "url": "https://x.com/benedito_h43258/status/2069981114685403395",
+          "views": 5,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @risextrade Ignoring it is foolish.",
+          "id": "2129067055060275695",
+          "url": "https://x.com/benedito_h43258/status/2129067055060275695",
+          "views": 2,
+          "likes": 0
+        }
+      ]
+    },
+    {
       "id": "1461948190161309697",
       "name": "Azad",
       "handle": "Azad32703190",
@@ -184493,6 +184823,59 @@
           "id": "2126849156757012655",
           "url": "https://x.com/LuizCezar25/status/2126849156757012655",
           "views": 7,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1440432978362994693",
+      "name": "Rafael_Ramos $ODY⚡KGeN🟠",
+      "handle": "RafaelR63714378",
+      "followers": 251,
+      "avatar": "https://pbs.twimg.com/profile_images/1981027494292516865/1OmiLz4o_normal.jpg",
+      "views": 15,
+      "likes": 0,
+      "posts": 2,
+      "mentions": 2,
+      "keyword": 0,
+      "firstPost": "Thu Jun 25 02:18:49 +0000 2026",
+      "lastPost": "Sat Dec 05 03:36:02 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff gm Rodrigo",
+          "id": "2069968524668231753",
+          "url": "https://x.com/RafaelR63714378/status/2069968524668231753",
+          "views": 11,
+          "likes": 0
+        },
+        {
+          "text": "@rodrigomcrypto @risextrade lets go guys",
+          "id": "2129057182687670755",
+          "url": "https://x.com/RafaelR63714378/status/2129057182687670755",
+          "views": 4,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1530968134902919168",
+      "name": "Burbak",
+      "handle": "0xKshetri",
+      "followers": 342,
+      "avatar": "https://pbs.twimg.com/profile_images/1842279950994522112/dcLCZghw_normal.jpg",
+      "views": 15,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 08:19:35 +0000 2026",
+      "lastPost": "Sat Dec 05 08:19:35 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@profundingpro @reya_xyz @PhoenixTrade @risextrade @pacifica_fi @tradexyz @sodex_official 👀",
+          "id": "2129128536896340117",
+          "url": "https://x.com/0xKshetri/status/2129128536896340117",
+          "views": 15,
           "likes": 0
         }
       ]
@@ -187071,36 +187454,6 @@
           "id": "2123618515160817901",
           "url": "https://x.com/0xTomol2l2ow/status/2123618515160817901",
           "views": 14,
-          "likes": 0
-        }
-      ]
-    },
-    {
-      "id": "1760599454271336448",
-      "name": "Benedito",
-      "handle": "benedito_h43258",
-      "followers": 145,
-      "avatar": "https://pbs.twimg.com/profile_images/1969108272683646976/NVML37pm_normal.jpg",
-      "views": 14,
-      "likes": 0,
-      "posts": 2,
-      "mentions": 2,
-      "keyword": 0,
-      "firstPost": "Thu Jun 25 03:08:50 +0000 2026",
-      "lastPost": "Mon Nov 23 03:41:29 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@rodrigomcrypto @risextrade airdrop szn never sleeps, good roundup man",
-          "id": "2124709897509953711",
-          "url": "https://x.com/benedito_h43258/status/2124709897509953711",
-          "views": 9,
-          "likes": 0
-        },
-        {
-          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff gm Rodrigo",
-          "id": "2069981114685403395",
-          "url": "https://x.com/benedito_h43258/status/2069981114685403395",
-          "views": 5,
           "likes": 0
         }
       ]
@@ -192480,29 +192833,6 @@
       ]
     },
     {
-      "id": "1440432978362994693",
-      "name": "Rafael_Ramos $ODY⚡KGeN🟠",
-      "handle": "RafaelR63714378",
-      "followers": 263,
-      "avatar": "https://pbs.twimg.com/profile_images/1981027494292516865/1OmiLz4o_normal.jpg",
-      "views": 11,
-      "likes": 0,
-      "posts": 1,
-      "mentions": 1,
-      "keyword": 0,
-      "firstPost": "Thu Jun 25 02:18:49 +0000 2026",
-      "lastPost": "Thu Jun 25 02:18:49 +0000 2026",
-      "topPosts": [
-        {
-          "text": "@rodrigomcrypto @TxFlow_L1 @risextrade @tradehotstuff gm Rodrigo",
-          "id": "2069968524668231753",
-          "url": "https://x.com/RafaelR63714378/status/2069968524668231753",
-          "views": 11,
-          "likes": 0
-        }
-      ]
-    },
-    {
       "id": "1252569290374602753",
       "name": "Yeesha🧡",
       "handle": "unique_yeesha",
@@ -197527,29 +197857,6 @@
           "text": "@moodenger @risextrade modal https://t.co/0wkbsnxOid",
           "id": "2128163740562735158",
           "url": "https://x.com/rullivan_/status/2128163740562735158",
-          "views": 10,
-          "likes": 1
-        }
-      ]
-    },
-    {
-      "id": "2082681976755216384",
-      "name": "Danish",
-      "handle": "Danishalpha00",
-      "followers": 60,
-      "avatar": "https://pbs.twimg.com/profile_images/2082682731314786305/wlUyCUZe_normal.jpg",
-      "views": 10,
-      "likes": 1,
-      "posts": 1,
-      "mentions": 1,
-      "keyword": 0,
-      "firstPost": "Wed Dec 02 14:55:08 +0000 2026",
-      "lastPost": "Wed Dec 02 14:55:08 +0000 2026",
-      "topPosts": [
-        {
-          "text": "After @variational_io TGE , Most volume will be going to 2 perp dexs.\n\n@TxFlow_L1 and @risextrade . Get position on both of these right now we are early . 15% BOOST on points.\n\n:- https://t.co/HB6aaP6hZl\n\n:-https://t.co/LqUZMaWphR \n\n@extendedapp already did there TGE",
-          "id": "2128140919279091818",
-          "url": "https://x.com/Danishalpha00/status/2128140919279091818",
           "views": 10,
           "likes": 1
         }
@@ -210716,6 +211023,29 @@
           "text": "@ManuelXBT @risextrade There were only 26 users in the competition?",
           "id": "2128250482992799775",
           "url": "https://x.com/sedasurc/status/2128250482992799775",
+          "views": 5,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "1896583989407993856",
+      "name": "Chaitanya ✨ 𝔽rAI",
+      "handle": "Chaitanya_2709_",
+      "followers": 2877,
+      "avatar": "https://pbs.twimg.com/profile_images/1983745016783605760/lf33spLa_normal.jpg",
+      "views": 5,
+      "likes": 0,
+      "posts": 1,
+      "mentions": 1,
+      "keyword": 0,
+      "firstPost": "Sat Dec 05 05:05:33 +0000 2026",
+      "lastPost": "Sat Dec 05 05:05:33 +0000 2026",
+      "topPosts": [
+        {
+          "text": "@_Miki777 @risextrade @bulktrade add a same sl bro \nand change leverage according area \n\nconfirm 4% and tp 8-12% like that",
+          "id": "2129079708738629915",
+          "url": "https://x.com/Chaitanya_2709_/status/2129079708738629915",
           "views": 5,
           "likes": 0
         }
